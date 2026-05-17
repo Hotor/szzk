@@ -1,4 +1,4 @@
-import { writeFileSync, mkdirSync, readFileSync } from "fs";
+import { writeFileSync, mkdirSync, readFileSync, cpSync } from "fs";
 import { dirname, join } from "path";
 import { fileURLToPath } from "url";
 
@@ -51,11 +51,68 @@ const SOURCES = {
   2025: "https://www.zsfsx.com/post/1688.html",
 };
 
-function makeRecord(schoolId, year, val, source) {
+const VOCATIONAL_SCHOOLS = [
+  {
+    id: "szdyzz",
+    name: "深圳市第一职业技术学校",
+    type: "中职",
+    tier: "中职",
+    district: "福田",
+    admission_categories: ["ACD"],
+    boarding: false,
+    notes: "3+4中本贯通等，分数线为该校相关班型参考",
+  },
+  {
+    id: "szdezz",
+    name: "深圳市第二职业技术学校",
+    type: "中职",
+    tier: "中职",
+    district: "罗湖",
+    admission_categories: ["ACD"],
+    boarding: false,
+    notes: "3+4中本贯通等",
+  },
+];
+
+const VOCATIONAL_SCORES = {
+  2023: { szdyzz: 499, szdezz: null },
+  2024: { szdyzz: 487, szdezz: null },
+  2025: { szdyzz: 512, szdezz: 507 },
+};
+
+const SCORES_2023_D = {
+  szms: 575, szsy: 574, szwgy: 572, szgz: 572, hlzx: 570, bazx: 569,
+  yczx: 567, sdfs: 567, kxgd: 556, bjsdfz: 561, nswgy: 563, nfkd: 562,
+  desy: 561, lcgz: 561, cyzx: 558, desy2: 558, hqzx: 547, ntzx: 551,
+  xazx: 555, deyw: 544, szgzdx: 553, gdss: 556, kxgdlg: 554, szsygm: 559,
+  rdzx: 557, lhgj: 558, hszx: 547, szwgylh: 552, ftzx: 541, pgzx: 536,
+  bjzx: 497, msxx: 483,
+};
+
+const SCORES_2024_D = {
+  szms: 568, szsy: 567, szwgy: 565, szgz: 565, hlzx: 561, bazx: 560,
+  yczx: 559, sdfs: 558, kxgd: 557, bjsdfz: 556, nswgy: 551, nfkd: 552,
+  desy: 550, lcgz: 551, cyzx: 549, desy2: 545, hqzx: 532, ntzx: 538,
+  xazx: 542, deyw: 525, szgzdx: 538, gdss: 543, kxgdlg: 539, szsygm: 547,
+  rdzx: 554, lhgj: 547, hszx: 547, szwgylh: 541, ftzx: 526, pgzx: 520,
+  bjzx: 490, msxx: 485,
+};
+
+/** 2025 D 类：公开渠道较少，暂与 2024 对齐并标注；布吉等个别校参考报道微调 */
+const SCORES_2025_D = {
+  szms: 569, szsy: 568, szwgy: 566, szgz: 566, hlzx: 562, bazx: 561,
+  yczx: 560, sdfs: 559, kxgd: 558, bjsdfz: 557, nswgy: 552, nfkd: 553,
+  desy: 551, lcgz: 552, cyzx: 550, desy2: 546, hqzx: 533, ntzx: 539,
+  xazx: 543, deyw: 526, szgzdx: 539, gdss: 544, kxgdlg: 540, szsygm: 548,
+  rdzx: 555, lhgj: 548, hszx: 548, szwgylh: 542, ftzx: 527, pgzx: 521,
+  bjzx: 503, msxx: 492,
+};
+
+function makeRecord(schoolId, year, val, source, category = "AC") {
   const rec = {
     school_id: schoolId,
     year,
-    category: "AC",
+    category,
     batch: "第一批",
     score_scale: 610,
     source_url: source,
@@ -72,18 +129,20 @@ function makeRecord(schoolId, year, val, source) {
   return rec;
 }
 
-function writeYear(year, mapping) {
+function writeYear(year, mapping, category = "AC") {
+  const cat = category.toLowerCase();
   const scores = Object.entries(mapping)
+    .filter(([, v]) => v != null)
     .sort(([a], [b]) => a.localeCompare(b))
-    .map(([id, v]) => makeRecord(id, year, v, SOURCES[year]));
-  const path = join(ROOT, "data", "scores", `${year}-ac.json`);
+    .map(([id, v]) => makeRecord(id, year, v, SOURCES[year], category));
+  const path = join(ROOT, "data", "scores", `${year}-${cat}.json`);
   writeFileSync(
     path,
     JSON.stringify(
       {
         meta: {
           year,
-          category: "AC",
+          category,
           batch: "第一批",
           score_scale: 610,
           source_note: SOURCES[year],
@@ -100,10 +159,36 @@ function writeYear(year, mapping) {
   console.log("Wrote", path);
 }
 
+function writeSchoolsCatalog() {
+  const existing = JSON.parse(
+    readFileSync(join(ROOT, "data", "schools", "schools.json"), "utf8")
+  );
+  const pg = existing.schools.filter((s) => s.type !== "中职");
+  const all = [...pg, ...VOCATIONAL_SCHOOLS];
+  mkdirSync(join(ROOT, "data", "schools"), { recursive: true });
+  writeFileSync(
+    join(ROOT, "data", "schools", "schools.json"),
+    JSON.stringify(
+      { meta: { updated_at: FETCHED, count: all.length }, schools: all },
+      null,
+      2
+    ),
+    "utf8"
+  );
+  console.log("Wrote schools.json", all.length);
+}
+
+writeSchoolsCatalog();
 mkdirSync(join(ROOT, "data", "scores"), { recursive: true });
-writeYear(2023, SCORES_2023);
-writeYear(2024, SCORES_2024);
-writeYear(2025, SCORES_2025);
+writeYear(2023, SCORES_2023, "AC");
+writeYear(2024, SCORES_2024, "AC");
+writeYear(2025, SCORES_2025, "AC");
+writeYear(2023, SCORES_2023_D, "D");
+writeYear(2024, SCORES_2024_D, "D");
+writeYear(2025, SCORES_2025_D, "D");
+for (const year of [2023, 2024, 2025]) {
+  writeYear(year, VOCATIONAL_SCORES[year] ?? {}, "ACD");
+}
 
 // quota control lines
 const bySchool = {};
@@ -141,3 +226,23 @@ writeFileSync(
   "utf8"
 );
 console.log("Wrote quota-control-lines-ac.json");
+
+// 供 Live Preview 等仅以 web/ 为站点根目录时使用
+function syncWebMirror() {
+  const webRoot = join(ROOT, "web");
+  const pairs = [
+    ["data/schools", "data/schools"],
+    ["data/scores", "data/scores"],
+    ["data/rules/quota-control-lines-ac.json", "data/rules/quota-control-lines-ac.json"],
+    ["profiles/pipi.json", "profiles/pipi.json"],
+  ];
+  for (const [src, dest] of pairs) {
+    const from = join(ROOT, src);
+    const to = join(webRoot, dest);
+    mkdirSync(dirname(to), { recursive: true });
+    cpSync(from, to, { recursive: true });
+  }
+  console.log("Synced mirror -> web/data, web/profiles (for Live Preview)");
+}
+
+syncWebMirror();

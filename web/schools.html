@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>分数线一览 · 皮皮 2026 深圳中考</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>深圳高中录取分数线一览</h1>
+      <p class="subtitle">皮皮 · 2026 · 610 分制原始分已换算为 630 展示</p>
+      <nav class="site-nav">
+        <a href="index.html">志愿模拟</a>
+        <a href="schools.html" class="active">分数线一览</a>
+      </nav>
+    </header>
+
+    <div id="load-error" class="error-banner" hidden></div>
+    <p id="data-warn" class="hint banner-hint"></p>
+
+    <main class="schools-page">
+      <section class="panel filters">
+        <h2>筛选</h2>
+        <div class="filter-grid">
+          <fieldset>
+            <legend>年份</legend>
+            <label><input type="radio" name="year-mode" value="1" checked /> 去年（2025）</label>
+            <label><input type="radio" name="year-mode" value="3" /> 近 3 年（2023—2025）</label>
+          </fieldset>
+
+          <fieldset>
+            <legend>学校类型</legend>
+            <label><input type="radio" name="school-type" value="all" /> 全部</label>
+            <label><input type="radio" name="school-type" value="senior" checked /> 普高</label>
+            <label><input type="radio" name="school-type" value="vocational" /> 职高 / 中职</label>
+          </fieldset>
+
+          <fieldset>
+            <legend>考生类别</legend>
+            <label><input type="radio" name="category" value="all" /> 全部</label>
+            <label><input type="radio" name="category" value="AC" checked /> AC</label>
+            <label><input type="radio" name="category" value="D" /> D</label>
+          </fieldset>
+
+          <fieldset>
+            <legend>走读</legend>
+            <label><input type="radio" name="day-only" value="all" checked /> 全部</label>
+            <label><input type="radio" name="day-only" value="yes" /> 有走读线</label>
+          </fieldset>
+
+          <fieldset class="score-filter">
+            <legend>预估分与分数带（630）</legend>
+            <p class="hint">仅显示「最近一年参考线」落在区间内的学校；绿底行表示预估分 ≥ 参考线（预计可达线）。</p>
+            <div class="score-row">
+              <label>分数 <input type="range" id="filter-estimate" min="450" max="610" value="576" /></label>
+              <strong><span id="filter-estimate-val">576</span></strong>
+            </div>
+            <div class="preset-row">
+              <button type="button" data-est-preset="conservative">保守</button>
+              <button type="button" data-est-preset="baseline">基准</button>
+              <button type="button" data-est-preset="optimistic">乐观</button>
+            </div>
+            <div class="margin-row">
+              <label>上线 + <input type="number" id="filter-margin-up" value="15" min="0" max="80" /></label>
+              <label>下线 − <input type="number" id="filter-margin-down" value="25" min="0" max="80" /></label>
+            </div>
+            <p id="band-hint" class="hint"></p>
+          </fieldset>
+        </div>
+      </section>
+
+      <p id="table-summary" class="table-summary"></p>
+
+      <section class="panel table-wrap">
+        <table id="score-table" class="score-table">
+          <thead id="score-table-head"></thead>
+          <tbody id="score-table-body"></tbody>
+        </table>
+      </section>
+
+      <p class="hint footnote">
+        说明：表格中数字为 630 分制。「宿/走」为住宿线 / 走读线。D 类 2025 年部分数据根据 2024 及公开报道估算，仅供参考。职高仅录入少量代表性学校。
+      </p>
+    </main>
+
+    <footer class="site-footer">
+      <a href="index.html">返回志愿模拟</a>
+    </footer>
+
+    <script type="module" src="js/schools-table.js"></script>
+  </body>
+</html>

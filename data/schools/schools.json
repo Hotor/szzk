@@ -1,37 +1,416 @@
 {
-  "meta": { "updated_at": "2026-05-17", "count": 32 },
+  "meta": {
+    "updated_at": "2026-05-17",
+    "count": 34
+  },
   "schools": [
-    { "id": "szms", "name": "深圳中学", "type": "公办普高", "tier": "四大", "district": "罗湖", "admission_categories": ["AC"], "boarding": true, "notes": "" },
-    { "id": "szsy", "name": "深圳实验学校（高中部）", "type": "公办普高", "tier": "四大", "district": "南山", "admission_categories": ["AC"], "boarding": true, "notes": "" },
-    { "id": "szgz", "name": "深圳市高级中学中心校区", "type": "公办普高", "tier": "四大", "district": "福田", "admission_categories": ["AC"], "boarding": true, "notes": "" },
-    { "id": "szwgy", "name": "深圳外国语学校", "type": "公办普高", "tier": "四大", "district": "盐田", "admission_categories": ["AC"], "boarding": true, "notes": "" },
-    { "id": "hlzx", "name": "红岭中学", "type": "公办普高", "tier": "八大", "district": "福田", "admission_categories": ["AC"], "boarding": true, "notes": "" },
-    { "id": "bazx", "name": "宝安中学（集团）高中部", "type": "公办普高", "tier": "八大", "district": "宝安", "admission_categories": ["AC"], "boarding": true, "notes": "" },
-    { "id": "yczx", "name": "育才中学", "type": "公办普高", "tier": "八大", "district": "南山", "admission_categories": ["AC"], "boarding": true, "notes": "" },
-    { "id": "sdfs", "name": "深圳大学附属中学", "type": "公办普高", "tier": "八大", "district": "南山", "admission_categories": ["AC"], "boarding": true, "notes": "" },
-    { "id": "kxgd", "name": "深圳科学高中", "type": "公办普高", "tier": "十大", "district": "龙岗", "admission_categories": ["AC"], "boarding": true, "notes": "" },
-    { "id": "bjsdfz", "name": "北京师范大学南山附属学校", "type": "公办普高", "tier": "区属重点", "district": "南山", "admission_categories": ["AC"], "boarding": true, "notes": "" },
-    { "id": "nswgy", "name": "南山外国语学校（集团）高级中学", "type": "公办普高", "tier": "十大", "district": "南山", "admission_categories": ["AC"], "boarding": true, "notes": "" },
-    { "id": "nfkd", "name": "南方科技大学附属中学", "type": "公办普高", "tier": "十大", "district": "宝安", "admission_categories": ["AC"], "boarding": true, "notes": "" },
-    { "id": "desy", "name": "深圳市第二高级中学", "type": "公办普高", "tier": "区属重点", "district": "南山", "admission_categories": ["AC"], "boarding": true, "notes": "" },
-    { "id": "lcgz", "name": "龙城高级中学", "type": "公办普高", "tier": "区属重点", "district": "龙岗", "admission_categories": ["AC"], "boarding": true, "notes": "" },
-    { "id": "cyzx", "name": "翠园中学", "type": "公办普高", "tier": "区属重点", "district": "罗湖", "admission_categories": ["AC"], "boarding": true, "notes": "" },
-    { "id": "desy2", "name": "深圳市第二实验学校", "type": "公办普高", "tier": "区属重点", "district": "罗湖", "admission_categories": ["AC"], "boarding": true, "notes": "" },
-    { "id": "hqzx", "name": "华侨城高级中学", "type": "公办普高", "tier": "区属重点", "district": "南山", "admission_categories": ["AC"], "boarding": true, "notes": "" },
-    { "id": "ntzx", "name": "南头中学", "type": "公办普高", "tier": "区属重点", "district": "南山", "admission_categories": ["AC"], "boarding": true, "notes": "" },
-    { "id": "xazx", "name": "新安中学（集团）高中部", "type": "公办普高", "tier": "区属重点", "district": "宝安", "admission_categories": ["AC"], "boarding": true, "notes": "" },
-    { "id": "deyw", "name": "深圳第二外国语学校", "type": "公办普高", "tier": "区属重点", "district": "龙华", "admission_categories": ["AC"], "boarding": true, "notes": "" },
-    { "id": "szgzdx", "name": "深圳市高级中学东校区", "type": "公办普高", "tier": "区属重点", "district": "坪山", "admission_categories": ["AC"], "boarding": true, "notes": "" },
-    { "id": "gdss", "name": "广东实验中学深圳学校", "type": "公办普高", "tier": "区属重点", "district": "龙岗", "admission_categories": ["AC"], "boarding": true, "notes": "" },
-    { "id": "kxgdlg", "name": "深圳科学高中龙岗分校", "type": "公办普高", "tier": "区属重点", "district": "龙岗", "admission_categories": ["AC"], "boarding": true, "notes": "" },
-    { "id": "szsygm", "name": "深圳实验学校光明高中部", "type": "公办普高", "tier": "区属重点", "district": "光明", "admission_categories": ["AC"], "boarding": true, "notes": "" },
-    { "id": "rdzx", "name": "人大附中深圳学校", "type": "公办普高", "tier": "区属重点", "district": "大鹏", "admission_categories": ["AC"], "boarding": true, "notes": "" },
-    { "id": "lhgj", "name": "龙华高级中学", "type": "公办普高", "tier": "区属重点", "district": "龙华", "admission_categories": ["AC"], "boarding": true, "notes": "" },
-    { "id": "hszx", "name": "红山中学", "type": "公办普高", "tier": "区属重点", "district": "龙华", "admission_categories": ["AC"], "boarding": true, "notes": "" },
-    { "id": "szwgylh", "name": "深圳外国语学校龙华高中部", "type": "公办普高", "tier": "区属重点", "district": "龙华", "admission_categories": ["AC"], "boarding": true, "notes": "" },
-    { "id": "ftzx", "name": "福田中学", "type": "公办普高", "tier": "区属", "district": "福田", "admission_categories": ["AC"], "boarding": true, "notes": "" },
-    { "id": "pgzx", "name": "平冈中学", "type": "公办普高", "tier": "区属", "district": "龙岗", "admission_categories": ["AC"], "boarding": true, "notes": "" },
-    { "id": "bjzx", "name": "布吉中学", "type": "公办普高", "tier": "保底公办", "district": "龙岗", "admission_categories": ["AC"], "boarding": false, "notes": "近年公办普高较低分段参考" },
-    { "id": "msxx", "name": "深圳市美术学校", "type": "公办普高", "tier": "艺术", "district": "罗湖", "admission_categories": ["AC"], "boarding": true, "notes": "艺术类需校考，分数线仅供参考" }
+    {
+      "id": "szms",
+      "name": "深圳中学",
+      "type": "公办普高",
+      "tier": "四大",
+      "district": "罗湖",
+      "admission_categories": [
+        "AC"
+      ],
+      "boarding": true,
+      "notes": ""
+    },
+    {
+      "id": "szsy",
+      "name": "深圳实验学校（高中部）",
+      "type": "公办普高",
+      "tier": "四大",
+      "district": "南山",
+      "admission_categories": [
+        "AC"
+      ],
+      "boarding": true,
+      "notes": ""
+    },
+    {
+      "id": "szgz",
+      "name": "深圳市高级中学中心校区",
+      "type": "公办普高",
+      "tier": "四大",
+      "district": "福田",
+      "admission_categories": [
+        "AC"
+      ],
+      "boarding": true,
+      "notes": ""
+    },
+    {
+      "id": "szwgy",
+      "name": "深圳外国语学校",
+      "type": "公办普高",
+      "tier": "四大",
+      "district": "盐田",
+      "admission_categories": [
+        "AC"
+      ],
+      "boarding": true,
+      "notes": ""
+    },
+    {
+      "id": "hlzx",
+      "name": "红岭中学",
+      "type": "公办普高",
+      "tier": "八大",
+      "district": "福田",
+      "admission_categories": [
+        "AC"
+      ],
+      "boarding": true,
+      "notes": ""
+    },
+    {
+      "id": "bazx",
+      "name": "宝安中学（集团）高中部",
+      "type": "公办普高",
+      "tier": "八大",
+      "district": "宝安",
+      "admission_categories": [
+        "AC"
+      ],
+      "boarding": true,
+      "notes": ""
+    },
+    {
+      "id": "yczx",
+      "name": "育才中学",
+      "type": "公办普高",
+      "tier": "八大",
+      "district": "南山",
+      "admission_categories": [
+        "AC"
+      ],
+      "boarding": true,
+      "notes": ""
+    },
+    {
+      "id": "sdfs",
+      "name": "深圳大学附属中学",
+      "type": "公办普高",
+      "tier": "八大",
+      "district": "南山",
+      "admission_categories": [
+        "AC"
+      ],
+      "boarding": true,
+      "notes": ""
+    },
+    {
+      "id": "kxgd",
+      "name": "深圳科学高中",
+      "type": "公办普高",
+      "tier": "十大",
+      "district": "龙岗",
+      "admission_categories": [
+        "AC"
+      ],
+      "boarding": true,
+      "notes": ""
+    },
+    {
+      "id": "bjsdfz",
+      "name": "北京师范大学南山附属学校",
+      "type": "公办普高",
+      "tier": "区属重点",
+      "district": "南山",
+      "admission_categories": [
+        "AC"
+      ],
+      "boarding": true,
+      "notes": ""
+    },
+    {
+      "id": "nswgy",
+      "name": "南山外国语学校（集团）高级中学",
+      "type": "公办普高",
+      "tier": "十大",
+      "district": "南山",
+      "admission_categories": [
+        "AC"
+      ],
+      "boarding": true,
+      "notes": ""
+    },
+    {
+      "id": "nfkd",
+      "name": "南方科技大学附属中学",
+      "type": "公办普高",
+      "tier": "十大",
+      "district": "宝安",
+      "admission_categories": [
+        "AC"
+      ],
+      "boarding": true,
+      "notes": ""
+    },
+    {
+      "id": "desy",
+      "name": "深圳市第二高级中学",
+      "type": "公办普高",
+      "tier": "区属重点",
+      "district": "南山",
+      "admission_categories": [
+        "AC"
+      ],
+      "boarding": true,
+      "notes": ""
+    },
+    {
+      "id": "lcgz",
+      "name": "龙城高级中学",
+      "type": "公办普高",
+      "tier": "区属重点",
+      "district": "龙岗",
+      "admission_categories": [
+        "AC"
+      ],
+      "boarding": true,
+      "notes": ""
+    },
+    {
+      "id": "cyzx",
+      "name": "翠园中学",
+      "type": "公办普高",
+      "tier": "区属重点",
+      "district": "罗湖",
+      "admission_categories": [
+        "AC"
+      ],
+      "boarding": true,
+      "notes": ""
+    },
+    {
+      "id": "desy2",
+      "name": "深圳市第二实验学校",
+      "type": "公办普高",
+      "tier": "区属重点",
+      "district": "罗湖",
+      "admission_categories": [
+        "AC"
+      ],
+      "boarding": true,
+      "notes": ""
+    },
+    {
+      "id": "hqzx",
+      "name": "华侨城高级中学",
+      "type": "公办普高",
+      "tier": "区属重点",
+      "district": "南山",
+      "admission_categories": [
+        "AC"
+      ],
+      "boarding": true,
+      "notes": ""
+    },
+    {
+      "id": "ntzx",
+      "name": "南头中学",
+      "type": "公办普高",
+      "tier": "区属重点",
+      "district": "南山",
+      "admission_categories": [
+        "AC"
+      ],
+      "boarding": true,
+      "notes": ""
+    },
+    {
+      "id": "xazx",
+      "name": "新安中学（集团）高中部",
+      "type": "公办普高",
+      "tier": "区属重点",
+      "district": "宝安",
+      "admission_categories": [
+        "AC"
+      ],
+      "boarding": true,
+      "notes": ""
+    },
+    {
+      "id": "deyw",
+      "name": "深圳第二外国语学校",
+      "type": "公办普高",
+      "tier": "区属重点",
+      "district": "龙华",
+      "admission_categories": [
+        "AC"
+      ],
+      "boarding": true,
+      "notes": ""
+    },
+    {
+      "id": "szgzdx",
+      "name": "深圳市高级中学东校区",
+      "type": "公办普高",
+      "tier": "区属重点",
+      "district": "坪山",
+      "admission_categories": [
+        "AC"
+      ],
+      "boarding": true,
+      "notes": ""
+    },
+    {
+      "id": "gdss",
+      "name": "广东实验中学深圳学校",
+      "type": "公办普高",
+      "tier": "区属重点",
+      "district": "龙岗",
+      "admission_categories": [
+        "AC"
+      ],
+      "boarding": true,
+      "notes": ""
+    },
+    {
+      "id": "kxgdlg",
+      "name": "深圳科学高中龙岗分校",
+      "type": "公办普高",
+      "tier": "区属重点",
+      "district": "龙岗",
+      "admission_categories": [
+        "AC"
+      ],
+      "boarding": true,
+      "notes": ""
+    },
+    {
+      "id": "szsygm",
+      "name": "深圳实验学校光明高中部",
+      "type": "公办普高",
+      "tier": "区属重点",
+      "district": "光明",
+      "admission_categories": [
+        "AC"
+      ],
+      "boarding": true,
+      "notes": ""
+    },
+    {
+      "id": "rdzx",
+      "name": "人大附中深圳学校",
+      "type": "公办普高",
+      "tier": "区属重点",
+      "district": "大鹏",
+      "admission_categories": [
+        "AC"
+      ],
+      "boarding": true,
+      "notes": ""
+    },
+    {
+      "id": "lhgj",
+      "name": "龙华高级中学",
+      "type": "公办普高",
+      "tier": "区属重点",
+      "district": "龙华",
+      "admission_categories": [
+        "AC"
+      ],
+      "boarding": true,
+      "notes": ""
+    },
+    {
+      "id": "hszx",
+      "name": "红山中学",
+      "type": "公办普高",
+      "tier": "区属重点",
+      "district": "龙华",
+      "admission_categories": [
+        "AC"
+      ],
+      "boarding": true,
+      "notes": ""
+    },
+    {
+      "id": "szwgylh",
+      "name": "深圳外国语学校龙华高中部",
+      "type": "公办普高",
+      "tier": "区属重点",
+      "district": "龙华",
+      "admission_categories": [
+        "AC"
+      ],
+      "boarding": true,
+      "notes": ""
+    },
+    {
+      "id": "ftzx",
+      "name": "福田中学",
+      "type": "公办普高",
+      "tier": "区属",
+      "district": "福田",
+      "admission_categories": [
+        "AC"
+      ],
+      "boarding": true,
+      "notes": ""
+    },
+    {
+      "id": "pgzx",
+      "name": "平冈中学",
+      "type": "公办普高",
+      "tier": "区属",
+      "district": "龙岗",
+      "admission_categories": [
+        "AC"
+      ],
+      "boarding": true,
+      "notes": ""
+    },
+    {
+      "id": "bjzx",
+      "name": "布吉中学",
+      "type": "公办普高",
+      "tier": "保底公办",
+      "district": "龙岗",
+      "admission_categories": [
+        "AC"
+      ],
+      "boarding": false,
+      "notes": "近年公办普高较低分段参考"
+    },
+    {
+      "id": "msxx",
+      "name": "深圳市美术学校",
+      "type": "公办普高",
+      "tier": "艺术",
+      "district": "罗湖",
+      "admission_categories": [
+        "AC"
+      ],
+      "boarding": true,
+      "notes": "艺术类需校考，分数线仅供参考"
+    },
+    {
+      "id": "szdyzz",
+      "name": "深圳市第一职业技术学校",
+      "type": "中职",
+      "tier": "中职",
+      "district": "福田",
+      "admission_categories": [
+        "ACD"
+      ],
+      "boarding": false,
+      "notes": "3+4中本贯通等，分数线为该校相关班型参考"
+    },
+    {
+      "id": "szdezz",
+      "name": "深圳市第二职业技术学校",
+      "type": "中职",
+      "tier": "中职",
+      "district": "罗湖",
+      "admission_categories": [
+        "ACD"
+      ],
+      "boarding": false,
+      "notes": "3+4中本贯通等"
+    }
   ]
 }

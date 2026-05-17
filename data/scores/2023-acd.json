@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "year": 2023,
+    "category": "ACD",
+    "batch": "第一批",
+    "score_scale": 610,
+    "source_note": "https://sz.bendibao.com/edu/2023727/924125.shtm",
+    "fetched_at": "2026-05-17",
+    "count": 1
+  },
+  "scores": [
+    {
+      "school_id": "szdyzz",
+      "year": 2023,
+      "category": "ACD",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://sz.bendibao.com/edu/2023727/924125.shtm",
+      "fetched_at": "2026-05-17",
+      "score": 499,
+      "score_boarding": 499,
+      "score_630_equiv": {
+        "score": 515,
+        "score_boarding": 515
+      }
+    }
+  ]
+}

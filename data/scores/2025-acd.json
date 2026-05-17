@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "year": 2025,
+    "category": "ACD",
+    "batch": "第一批",
+    "score_scale": 610,
+    "source_note": "https://www.zsfsx.com/post/1688.html",
+    "fetched_at": "2026-05-17",
+    "count": 2
+  },
+  "scores": [
+    {
+      "school_id": "szdezz",
+      "year": 2025,
+      "category": "ACD",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://www.zsfsx.com/post/1688.html",
+      "fetched_at": "2026-05-17",
+      "score": 507,
+      "score_boarding": 507,
+      "score_630_equiv": {
+        "score": 524,
+        "score_boarding": 524
+      }
+    },
+    {
+      "school_id": "szdyzz",
+      "year": 2025,
+      "category": "ACD",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://www.zsfsx.com/post/1688.html",
+      "fetched_at": "2026-05-17",
+      "score": 512,
+      "score_boarding": 512,
+      "score_630_equiv": {
+        "score": 529,
+        "score_boarding": 529
+      }
+    }
+  ]
+}

@@ -41,7 +41,24 @@ cd E:\gang\zk\web
 npx --yes serve -p 8080
 ```
 
-浏览器打开 http://localhost:8080（详见 [web/README.md](web/README.md)）
+浏览器打开 http://localhost:8080（志愿模拟）或 http://localhost:8080/schools.html（分数线表，详见 [web/README.md](web/README.md)）
+
+### 推送到 GitHub 后在线浏览（推荐）
+
+已配置 [GitHub Actions](.github/workflows/pages.yml)，把静态站发布到 **GitHub Pages**。
+
+1. 将仓库推到 GitHub（默认分支 `main` 或 `master`）。
+2. 打开仓库 **Settings → Pages → Build and deployment**，将 **Source** 设为 **GitHub Actions**（不要选 “Deploy from branch”）。
+3. 推送后等 Actions 里 `Deploy web to GitHub Pages` 跑绿。
+4. 在 **Settings → Pages** 查看站点地址，一般为：
+   - `https://<你的用户名>.github.io/<仓库名>/`
+5. 在浏览器打开：
+   - 志愿模拟：`.../<仓库名>/index.html` 或 `.../<仓库名>/`
+   - 分数线表：`.../<仓库名>/schools.html`
+
+说明：`web/data` 在本地被 `.gitignore` 忽略，但 CI 会在发布前执行 `node scripts/generate_score_data.mjs` 自动生成，无需把镜像数据提交进 Git。
+
+**私有仓库**：免费版 GitHub Pages 仅支持公开仓库；私有库需 GitHub Pro，或改用 [Cloudflare Pages](https://pages.cloudflare.com/) / [Netlify](https://www.netlify.com/) 连接同一仓库（同样选发布目录 `web`，构建命令填 `node ../scripts/generate_score_data.mjs` 或把构建根设为仓库根）。
 
 ### 重新生成分数线 JSON（含 630 换算）
 

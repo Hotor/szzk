@@ -22,7 +22,21 @@ npx --yes serve -p 8080
 
 **不要用 `file://` 打开**，否则无法 `fetch` JSON。
 
-## 功能
+### Microsoft Live Preview
+
+1. 在 Cursor 中打开工作区 **`E:\gang\zk`（项目根，不是只打开 web 文件夹）**。
+2. 对 `web/index.html` 使用 Live Preview。
+3. 若仍 404：在项目根执行 `node scripts/generate_score_data.mjs`，会把 `data/`、`profiles/pipi.json` 同步到 `web/data/`、`web/profiles/`（专供预览服务器根目录在 `web/` 的情况）。
+4. 预览后 **刷新页面**（Ctrl+F5）。
+
+## 页面
+
+| 文件 | 功能 |
+|------|------|
+| `index.html` | 志愿顺序、投档模拟 |
+| `schools.html` | **分数线一览表**（筛选、分数带、预计命中高亮） |
+
+## 功能（志愿模拟）
 
 - 滑动条调整 630 分制预估分，显示与 2025 年线的线差
 - 拖拽 / 上下移动排序第一批 12 个普高志愿

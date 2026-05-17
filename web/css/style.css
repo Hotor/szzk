@@ -256,3 +256,173 @@ body {
 .site-footer a {
   color: var(--accent);
 }
+
+.site-nav {
+  display: flex;
+  gap: 1rem;
+  margin-top: 0.75rem;
+  font-size: 0.9rem;
+}
+
+.site-nav a {
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: none;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+}
+
+.site-nav a:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.site-nav a.active {
+  background: rgba(255, 255, 255, 0.2);
+  font-weight: 600;
+}
+
+.schools-page {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 1rem 1.5rem 2rem;
+}
+
+.banner-hint {
+  margin: 0.5rem 1.5rem;
+  padding: 0 0.25rem;
+}
+
+.filter-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.filter-grid fieldset {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.65rem 0.85rem;
+  margin: 0;
+}
+
+.filter-grid legend {
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 0 0.25rem;
+}
+
+.filter-grid label {
+  display: block;
+  font-size: 0.85rem;
+  margin: 0.35rem 0;
+  cursor: pointer;
+}
+
+.score-filter {
+  grid-column: 1 / -1;
+}
+
+.score-row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 0.5rem 0;
+}
+
+.score-row input[type="range"] {
+  flex: 1;
+  min-width: 120px;
+}
+
+.margin-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin: 0.5rem 0;
+}
+
+.margin-row input[type="number"] {
+  width: 4rem;
+  margin-left: 0.25rem;
+}
+
+.table-summary {
+  margin: 0.75rem 1.5rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.table-wrap {
+  overflow-x: auto;
+  padding: 0;
+}
+
+.score-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+}
+
+.score-table th,
+.score-table td {
+  padding: 0.5rem 0.65rem;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+}
+
+.score-table thead th {
+  position: sticky;
+  top: 0;
+  background: #f0ebe4;
+  z-index: 1;
+  white-space: nowrap;
+}
+
+.th-sub {
+  font-weight: normal;
+  font-size: 0.7rem;
+  color: var(--muted);
+}
+
+.score-table td.num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.score-table td.name {
+  font-weight: 500;
+  min-width: 10rem;
+}
+
+.score-table tr.row-hit {
+  background: #e8f5ee;
+  box-shadow: inset 3px 0 0 var(--ok);
+}
+
+.score-table tr.row-hit td.name {
+  color: var(--ok);
+  font-weight: 700;
+}
+
+.score-table tr.row-band {
+  background: #fff9e6;
+}
+
+.score-table td.pos {
+  color: var(--ok);
+  font-weight: 600;
+}
+
+.score-table td.neg {
+  color: #9b1c1c;
+}
+
+.score-table td.empty {
+  text-align: center;
+  color: var(--muted);
+  padding: 2rem;
+}
+
+.footnote {
+  margin: 1rem 1.5rem 0;
+}

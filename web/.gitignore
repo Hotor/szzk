@@ -1,0 +1,3 @@
+# Live Preview 用镜像，由 scripts/generate_score_data.mjs 生成
+/data/
+/profiles/
