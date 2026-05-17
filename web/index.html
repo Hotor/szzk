@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>皮皮 · 2026 深圳中考志愿模拟</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>皮皮 · 2026 深圳中考志愿模拟</h1>
+      <p class="subtitle">本地辅助工具 · 非官方 · 数据截至 2026-05-17</p>
+    </header>
+
+    <div id="load-error" class="error-banner" hidden></div>
+
+    <main class="layout">
+      <aside class="panel sidebar">
+        <h2>预估分（630 分制）</h2>
+        <input
+          type="range"
+          id="estimate-score"
+          min="450"
+          max="610"
+          value="576"
+          step="1"
+        />
+        <p class="score-display"><span id="estimate-score-val">576</span> 分</p>
+        <div class="preset-row">
+          <button type="button" data-preset="conservative">保守</button>
+          <button type="button" data-preset="baseline">基准</button>
+          <button type="button" data-preset="optimistic">乐观</button>
+        </div>
+        <p class="hint">请在 profiles/pipi.json 填写三档分数后使用预设按钮。</p>
+
+        <h2>名额分配批</h2>
+        <label>
+          学校
+          <select id="quota-school"></select>
+        </label>
+        <label class="checkbox">
+          <input type="checkbox" id="has-quota" checked />
+          本校有分配名额
+        </label>
+
+        <button type="button" id="sim-btn" class="primary">运行模拟</button>
+        <button type="button" id="export-btn">复制志愿清单</button>
+      </aside>
+
+      <section class="panel main-panel">
+        <h2>第一批普高志愿顺序（可拖拽排序）</h2>
+        <div class="add-row">
+          <select id="add-school"></select>
+          <button type="button" id="add-school-btn">添加</button>
+        </div>
+        <ul id="volunteer-list" class="volunteer-list"></ul>
+        <div id="sim-result" class="sim-result"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a href="../docs/2026-rules.md">规则摘要</a>
+      ·
+      <a href="../docs/plans/plan-balanced.md">均衡方案</a>
+      ·
+      <a href="https://szeb.sz.gov.cn/" target="_blank" rel="noopener">深圳招考办</a>
+    </footer>
+
+    <script type="module" src="js/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,25 @@
+{
+  "meta": {
+    "junior_school": "请改为皮皮就读初中全称",
+    "year": 2026,
+    "category": "AC",
+    "status": "待公布",
+    "note": "市招考办或初中学校公布名额分配计划后，将各校分配到本校的人数填入 allocations；文件名建议改为「{初中校名}-2026.json」",
+    "source_url": "",
+    "fetched_at": null
+  },
+  "allocations": [
+    {
+      "high_school_id": "szms",
+      "high_school_name": "深圳中学",
+      "quota_count": null,
+      "notes": ""
+    },
+    {
+      "high_school_id": "hlzx",
+      "high_school_name": "红岭中学",
+      "quota_count": null,
+      "notes": ""
+    }
+  ]
+}

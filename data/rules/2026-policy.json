@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "document": "深圳市教育局关于做好2026年高中阶段学校考试招生工作的通知",
+    "document_id": "深教〔2026〕34号",
+    "published": "2026-03-16",
+    "source_url": "https://szeb.sz.gov.cn/szzkw/zcwj/content/post_12687204.html",
+    "snapshot_at": "2026-05-17"
+  },
+  "exam": {
+    "total_score": 630,
+    "subjects": [
+      { "id": "chinese", "name": "语文", "score": 120, "format": "闭卷笔试" },
+      { "id": "math", "name": "数学", "score": 100, "format": "闭卷笔试" },
+      { "id": "english", "name": "英语", "score": 100, "format": "闭卷笔试+听说25" },
+      { "id": "physics_chemistry", "name": "物理与化学（合卷）", "score": 140, "format": "笔试+实验操作20" },
+      { "id": "history", "name": "历史", "score": 70, "format": "闭卷笔试" },
+      { "id": "morality", "name": "道德与法治", "score": 50, "format": "开卷笔试" },
+      { "id": "pe", "name": "体育与健康", "score": 50, "format": "过程性14+现场36" }
+    ],
+    "reference_subjects": [
+      { "id": "biology_geography", "name": "生物学与地理（合卷）", "in_total": false, "required_for_admission": true }
+    ],
+    "tie_breaker": ["biology_geography", "chinese_math_english_sum"]
+  },
+  "volunteer_batches": [
+    { "id": "autonomous", "name": "自主招生批", "slots": 1 },
+    { "id": "quota", "name": "名额分配批", "slots": 1 },
+    {
+      "id": "unified_1",
+      "name": "统一招生第一批",
+      "slots": 16,
+      "breakdown": { "senior_high": 12, "vocational": 4 },
+      "day_student_adjust_max": 4
+    },
+    { "id": "unified_2", "name": "统一招生第二批", "slots": 18 },
+    { "id": "unified_3", "name": "统一招生第三批", "slots": 6 }
+  ],
+  "volunteer_period": { "start": "2026-05-23", "end": "2026-06-01", "note": "自主招生时间另行通知" },
+  "admission": {
+    "unified_principle": "分数优先、依照志愿顺序",
+    "batch_order": ["autonomous", "quota", "unified_1", "unified_2", "unified_3"],
+    "no_transfer_after_admission": true
+  },
+  "tier1_public_requirements": {
+    "moral_quality": "达标",
+    "min_subject_grades": "C+",
+    "subjects": ["chinese", "math", "english", "physics_chemistry", "history", "morality"],
+    "pe_min_grade": "C"
+  },
+  "quota_allocation": {
+    "ratio_of_plan": 0.5,
+    "control_line": {
+      "years": [2023, 2024, 2025],
+      "scale_convert_to": 630,
+      "drop_points": 20,
+      "formula": "avg(converted_admission_scores) - 20",
+      "convert_formula": "round(score_610 * 630 / 610)"
+    },
+    "eligibility": {
+      "continuous_enrollment_from_grade7": true,
+      "transfer_from_outside_city_grade9_ok": true,
+      "no_quota_after_in_city_transfer": true
+    }
+  },
+  "historical_score_scale": { "2023": 610, "2024": 610, "2025": 610, "2026": 630 }
+}

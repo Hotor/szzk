@@ -1,0 +1,493 @@
+{
+  "meta": {
+    "year": 2023,
+    "category": "AC",
+    "batch": "第一批",
+    "score_scale": 610,
+    "source_note": "https://sz.bendibao.com/edu/2023727/924125.shtm",
+    "fetched_at": "2026-05-17",
+    "count": 32
+  },
+  "scores": [
+    {
+      "school_id": "bazx",
+      "year": 2023,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://sz.bendibao.com/edu/2023727/924125.shtm",
+      "fetched_at": "2026-05-17",
+      "score": 568,
+      "score_boarding": 568,
+      "score_630_equiv": {
+        "score": 587,
+        "score_boarding": 587
+      }
+    },
+    {
+      "school_id": "bjsdfz",
+      "year": 2023,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://sz.bendibao.com/edu/2023727/924125.shtm",
+      "fetched_at": "2026-05-17",
+      "score": 563,
+      "score_boarding": 563,
+      "score_630_equiv": {
+        "score": 581,
+        "score_boarding": 581
+      }
+    },
+    {
+      "school_id": "bjzx",
+      "year": 2023,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://sz.bendibao.com/edu/2023727/924125.shtm",
+      "fetched_at": "2026-05-17",
+      "score": 456,
+      "score_boarding": 456,
+      "score_630_equiv": {
+        "score": 471,
+        "score_boarding": 471
+      }
+    },
+    {
+      "school_id": "cyzx",
+      "year": 2023,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://sz.bendibao.com/edu/2023727/924125.shtm",
+      "fetched_at": "2026-05-17",
+      "score": 559,
+      "score_boarding": 559,
+      "score_630_equiv": {
+        "score": 577,
+        "score_boarding": 577
+      }
+    },
+    {
+      "school_id": "desy",
+      "year": 2023,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://sz.bendibao.com/edu/2023727/924125.shtm",
+      "fetched_at": "2026-05-17",
+      "score": 561,
+      "score_boarding": 561,
+      "score_630_equiv": {
+        "score": 579,
+        "score_boarding": 579
+      }
+    },
+    {
+      "school_id": "desy2",
+      "year": 2023,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://sz.bendibao.com/edu/2023727/924125.shtm",
+      "fetched_at": "2026-05-17",
+      "score": 558,
+      "score_boarding": 558,
+      "score_630_equiv": {
+        "score": 576,
+        "score_boarding": 576
+      }
+    },
+    {
+      "school_id": "deyw",
+      "year": 2023,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://sz.bendibao.com/edu/2023727/924125.shtm",
+      "fetched_at": "2026-05-17",
+      "score": 541,
+      "score_boarding": 541,
+      "score_630_equiv": {
+        "score": 559,
+        "score_boarding": 559
+      }
+    },
+    {
+      "school_id": "ftzx",
+      "year": 2023,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://sz.bendibao.com/edu/2023727/924125.shtm",
+      "fetched_at": "2026-05-17",
+      "score": 538,
+      "score_boarding": 538,
+      "score_630_equiv": {
+        "score": 556,
+        "score_boarding": 556
+      }
+    },
+    {
+      "school_id": "gdss",
+      "year": 2023,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://sz.bendibao.com/edu/2023727/924125.shtm",
+      "fetched_at": "2026-05-17",
+      "score": 554,
+      "score_boarding": 554,
+      "score_630_equiv": {
+        "score": 572,
+        "score_boarding": 572
+      }
+    },
+    {
+      "school_id": "hlzx",
+      "year": 2023,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://sz.bendibao.com/edu/2023727/924125.shtm",
+      "fetched_at": "2026-05-17",
+      "score": 569,
+      "score_boarding": 569,
+      "score_630_equiv": {
+        "score": 588,
+        "score_boarding": 588
+      }
+    },
+    {
+      "school_id": "hqzx",
+      "year": 2023,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://sz.bendibao.com/edu/2023727/924125.shtm",
+      "fetched_at": "2026-05-17",
+      "score": 547,
+      "score_boarding": 547,
+      "score_630_equiv": {
+        "score": 565,
+        "score_boarding": 565
+      }
+    },
+    {
+      "school_id": "hszx",
+      "year": 2023,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://sz.bendibao.com/edu/2023727/924125.shtm",
+      "fetched_at": "2026-05-17",
+      "score": 544,
+      "score_boarding": 544,
+      "score_630_equiv": {
+        "score": 562,
+        "score_boarding": 562
+      }
+    },
+    {
+      "school_id": "kxgd",
+      "year": 2023,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://sz.bendibao.com/edu/2023727/924125.shtm",
+      "fetched_at": "2026-05-17",
+      "score": 565,
+      "score_boarding": 565,
+      "score_630_equiv": {
+        "score": 584,
+        "score_boarding": 584
+      }
+    },
+    {
+      "school_id": "kxgdlg",
+      "year": 2023,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://sz.bendibao.com/edu/2023727/924125.shtm",
+      "fetched_at": "2026-05-17",
+      "score": 552,
+      "score_boarding": 552,
+      "score_630_equiv": {
+        "score": 570,
+        "score_boarding": 570
+      }
+    },
+    {
+      "school_id": "lcgz",
+      "year": 2023,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://sz.bendibao.com/edu/2023727/924125.shtm",
+      "fetched_at": "2026-05-17",
+      "score": 560,
+      "score_boarding": 560,
+      "score_630_equiv": {
+        "score": 578,
+        "score_boarding": 578
+      }
+    },
+    {
+      "school_id": "lhgj",
+      "year": 2023,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://sz.bendibao.com/edu/2023727/924125.shtm",
+      "fetched_at": "2026-05-17",
+      "score": 557,
+      "score_boarding": 557,
+      "score_630_equiv": {
+        "score": 575,
+        "score_boarding": 575
+      }
+    },
+    {
+      "school_id": "msxx",
+      "year": 2023,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://sz.bendibao.com/edu/2023727/924125.shtm",
+      "fetched_at": "2026-05-17",
+      "score": 472,
+      "score_boarding": 472,
+      "score_630_equiv": {
+        "score": 487,
+        "score_boarding": 487
+      }
+    },
+    {
+      "school_id": "nfkd",
+      "year": 2023,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://sz.bendibao.com/edu/2023727/924125.shtm",
+      "fetched_at": "2026-05-17",
+      "score": 561,
+      "score_boarding": 561,
+      "score_630_equiv": {
+        "score": 579,
+        "score_boarding": 579
+      }
+    },
+    {
+      "school_id": "nswgy",
+      "year": 2023,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://sz.bendibao.com/edu/2023727/924125.shtm",
+      "fetched_at": "2026-05-17",
+      "score": 561,
+      "score_boarding": 561,
+      "score_630_equiv": {
+        "score": 579,
+        "score_boarding": 579
+      }
+    },
+    {
+      "school_id": "ntzx",
+      "year": 2023,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://sz.bendibao.com/edu/2023727/924125.shtm",
+      "fetched_at": "2026-05-17",
+      "score": 549,
+      "score_boarding": 549,
+      "score_630_equiv": {
+        "score": 567,
+        "score_boarding": 567
+      }
+    },
+    {
+      "school_id": "pgzx",
+      "year": 2023,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://sz.bendibao.com/edu/2023727/924125.shtm",
+      "fetched_at": "2026-05-17",
+      "score": 519,
+      "score_boarding": 519,
+      "score_630_equiv": {
+        "score": 536,
+        "score_boarding": 536
+      }
+    },
+    {
+      "school_id": "rdzx",
+      "year": 2023,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://sz.bendibao.com/edu/2023727/924125.shtm",
+      "fetched_at": "2026-05-17",
+      "score": 556,
+      "score_boarding": 556,
+      "score_630_equiv": {
+        "score": 574,
+        "score_boarding": 574
+      }
+    },
+    {
+      "school_id": "sdfs",
+      "year": 2023,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://sz.bendibao.com/edu/2023727/924125.shtm",
+      "fetched_at": "2026-05-17",
+      "score": 567,
+      "score_boarding": 567,
+      "score_630_equiv": {
+        "score": 586,
+        "score_boarding": 586
+      }
+    },
+    {
+      "school_id": "szgz",
+      "year": 2023,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://sz.bendibao.com/edu/2023727/924125.shtm",
+      "fetched_at": "2026-05-17",
+      "score": 572,
+      "score_boarding": 572,
+      "score_630_equiv": {
+        "score": 591,
+        "score_boarding": 591
+      }
+    },
+    {
+      "school_id": "szgzdx",
+      "year": 2023,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://sz.bendibao.com/edu/2023727/924125.shtm",
+      "fetched_at": "2026-05-17",
+      "score": 554,
+      "score_boarding": 554,
+      "score_630_equiv": {
+        "score": 572,
+        "score_boarding": 572
+      }
+    },
+    {
+      "school_id": "szms",
+      "year": 2023,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://sz.bendibao.com/edu/2023727/924125.shtm",
+      "fetched_at": "2026-05-17",
+      "score": 574,
+      "score_boarding": 574,
+      "score_630_equiv": {
+        "score": 593,
+        "score_boarding": 593
+      }
+    },
+    {
+      "school_id": "szsy",
+      "year": 2023,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://sz.bendibao.com/edu/2023727/924125.shtm",
+      "fetched_at": "2026-05-17",
+      "score": 573,
+      "score_boarding": 573,
+      "score_630_equiv": {
+        "score": 592,
+        "score_boarding": 592
+      }
+    },
+    {
+      "school_id": "szsygm",
+      "year": 2023,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://sz.bendibao.com/edu/2023727/924125.shtm",
+      "fetched_at": "2026-05-17",
+      "score": 557,
+      "score_boarding": 557,
+      "score_630_equiv": {
+        "score": 575,
+        "score_boarding": 575
+      }
+    },
+    {
+      "school_id": "szwgy",
+      "year": 2023,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://sz.bendibao.com/edu/2023727/924125.shtm",
+      "fetched_at": "2026-05-17",
+      "score": 572,
+      "score_boarding": 572,
+      "score_630_equiv": {
+        "score": 591,
+        "score_boarding": 591
+      }
+    },
+    {
+      "school_id": "szwgylh",
+      "year": 2023,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://sz.bendibao.com/edu/2023727/924125.shtm",
+      "fetched_at": "2026-05-17",
+      "score": 555,
+      "score_boarding": 555,
+      "score_630_equiv": {
+        "score": 573,
+        "score_boarding": 573
+      }
+    },
+    {
+      "school_id": "xazx",
+      "year": 2023,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://sz.bendibao.com/edu/2023727/924125.shtm",
+      "fetched_at": "2026-05-17",
+      "score": 554,
+      "score_boarding": 554,
+      "score_630_equiv": {
+        "score": 572,
+        "score_boarding": 572
+      }
+    },
+    {
+      "school_id": "yczx",
+      "year": 2023,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://sz.bendibao.com/edu/2023727/924125.shtm",
+      "fetched_at": "2026-05-17",
+      "score": 567,
+      "score_boarding": 567,
+      "score_630_equiv": {
+        "score": 586,
+        "score_boarding": 586
+      }
+    }
+  ]
+}

@@ -1,0 +1,520 @@
+{
+  "meta": {
+    "category": "AC",
+    "drop_points": 20
+  },
+  "schools": [
+    {
+      "school_id": "bazx",
+      "years_used": [
+        2023,
+        2024,
+        2025
+      ],
+      "scores_630": [
+        587,
+        577,
+        582
+      ],
+      "avg_630": 582,
+      "quota_control_line_630": 562,
+      "formula": "avg(2023-2025 AC线_630) - 20"
+    },
+    {
+      "school_id": "bjsdfz",
+      "years_used": [
+        2023,
+        2024,
+        2025
+      ],
+      "scores_630": [
+        581,
+        574,
+        576
+      ],
+      "avg_630": 577,
+      "quota_control_line_630": 557,
+      "formula": "avg(2023-2025 AC线_630) - 20"
+    },
+    {
+      "school_id": "bjzx",
+      "years_used": [
+        2023,
+        2024,
+        2025
+      ],
+      "scores_630": [
+        471,
+        465,
+        477
+      ],
+      "avg_630": 471,
+      "quota_control_line_630": 451,
+      "formula": "avg(2023-2025 AC线_630) - 20"
+    },
+    {
+      "school_id": "cyzx",
+      "years_used": [
+        2023,
+        2024,
+        2025
+      ],
+      "scores_630": [
+        577,
+        566,
+        569
+      ],
+      "avg_630": 570.7,
+      "quota_control_line_630": 550.7,
+      "formula": "avg(2023-2025 AC线_630) - 20"
+    },
+    {
+      "school_id": "desy",
+      "years_used": [
+        2023,
+        2024,
+        2025
+      ],
+      "scores_630": [
+        579,
+        569,
+        572
+      ],
+      "avg_630": 573.3,
+      "quota_control_line_630": 553.3,
+      "formula": "avg(2023-2025 AC线_630) - 20"
+    },
+    {
+      "school_id": "desy2",
+      "years_used": [
+        2023,
+        2024,
+        2025
+      ],
+      "scores_630": [
+        576,
+        566,
+        566
+      ],
+      "avg_630": 569.3,
+      "quota_control_line_630": 549.3,
+      "formula": "avg(2023-2025 AC线_630) - 20"
+    },
+    {
+      "school_id": "deyw",
+      "years_used": [
+        2023,
+        2024,
+        2025
+      ],
+      "scores_630": [
+        559,
+        540,
+        542
+      ],
+      "avg_630": 547,
+      "quota_control_line_630": 527,
+      "formula": "avg(2023-2025 AC线_630) - 20"
+    },
+    {
+      "school_id": "ftzx",
+      "years_used": [
+        2023,
+        2024,
+        2025
+      ],
+      "scores_630": [
+        556,
+        540,
+        538
+      ],
+      "avg_630": 544.7,
+      "quota_control_line_630": 524.7,
+      "formula": "avg(2023-2025 AC线_630) - 20"
+    },
+    {
+      "school_id": "gdss",
+      "years_used": [
+        2023,
+        2024,
+        2025
+      ],
+      "scores_630": [
+        572,
+        560,
+        559
+      ],
+      "avg_630": 563.7,
+      "quota_control_line_630": 543.7,
+      "formula": "avg(2023-2025 AC线_630) - 20"
+    },
+    {
+      "school_id": "hlzx",
+      "years_used": [
+        2023,
+        2024,
+        2025
+      ],
+      "scores_630": [
+        588,
+        578,
+        584
+      ],
+      "avg_630": 583.3,
+      "quota_control_line_630": 563.3,
+      "formula": "avg(2023-2025 AC线_630) - 20"
+    },
+    {
+      "school_id": "hqzx",
+      "years_used": [
+        2023,
+        2024,
+        2025
+      ],
+      "scores_630": [
+        565,
+        547,
+        549
+      ],
+      "avg_630": 553.7,
+      "quota_control_line_630": 533.7,
+      "formula": "avg(2023-2025 AC线_630) - 20"
+    },
+    {
+      "school_id": "hszx",
+      "years_used": [
+        2023,
+        2024,
+        2025
+      ],
+      "scores_630": [
+        562,
+        562,
+        560
+      ],
+      "avg_630": 561.3,
+      "quota_control_line_630": 541.3,
+      "formula": "avg(2023-2025 AC线_630) - 20"
+    },
+    {
+      "school_id": "kxgd",
+      "years_used": [
+        2023,
+        2024,
+        2025
+      ],
+      "scores_630": [
+        584,
+        573,
+        578
+      ],
+      "avg_630": 578.3,
+      "quota_control_line_630": 558.3,
+      "formula": "avg(2023-2025 AC线_630) - 20"
+    },
+    {
+      "school_id": "kxgdlg",
+      "years_used": [
+        2023,
+        2024,
+        2025
+      ],
+      "scores_630": [
+        570,
+        556,
+        555
+      ],
+      "avg_630": 560.3,
+      "quota_control_line_630": 540.3,
+      "formula": "avg(2023-2025 AC线_630) - 20"
+    },
+    {
+      "school_id": "lcgz",
+      "years_used": [
+        2023,
+        2024,
+        2025
+      ],
+      "scores_630": [
+        578,
+        557,
+        568
+      ],
+      "avg_630": 567.7,
+      "quota_control_line_630": 547.7,
+      "formula": "avg(2023-2025 AC线_630) - 20"
+    },
+    {
+      "school_id": "lhgj",
+      "years_used": [
+        2023,
+        2024,
+        2025
+      ],
+      "scores_630": [
+        575,
+        565,
+        563
+      ],
+      "avg_630": 567.7,
+      "quota_control_line_630": 547.7,
+      "formula": "avg(2023-2025 AC线_630) - 20"
+    },
+    {
+      "school_id": "msxx",
+      "years_used": [
+        2023,
+        2024,
+        2025
+      ],
+      "scores_630": [
+        487,
+        456,
+        474
+      ],
+      "avg_630": 472.3,
+      "quota_control_line_630": 452.3,
+      "formula": "avg(2023-2025 AC线_630) - 20"
+    },
+    {
+      "school_id": "nfkd",
+      "years_used": [
+        2023,
+        2024,
+        2025
+      ],
+      "scores_630": [
+        579,
+        567,
+        574
+      ],
+      "avg_630": 573.3,
+      "quota_control_line_630": 553.3,
+      "formula": "avg(2023-2025 AC线_630) - 20"
+    },
+    {
+      "school_id": "nswgy",
+      "years_used": [
+        2023,
+        2024,
+        2025
+      ],
+      "scores_630": [
+        579,
+        569,
+        574
+      ],
+      "avg_630": 574,
+      "quota_control_line_630": 554,
+      "formula": "avg(2023-2025 AC线_630) - 20"
+    },
+    {
+      "school_id": "ntzx",
+      "years_used": [
+        2023,
+        2024,
+        2025
+      ],
+      "scores_630": [
+        567,
+        550,
+        548
+      ],
+      "avg_630": 555,
+      "quota_control_line_630": 535,
+      "formula": "avg(2023-2025 AC线_630) - 20"
+    },
+    {
+      "school_id": "pgzx",
+      "years_used": [
+        2023,
+        2024,
+        2025
+      ],
+      "scores_630": [
+        536,
+        527,
+        525
+      ],
+      "avg_630": 529.3,
+      "quota_control_line_630": 509.3,
+      "formula": "avg(2023-2025 AC线_630) - 20"
+    },
+    {
+      "school_id": "rdzx",
+      "years_used": [
+        2023,
+        2024,
+        2025
+      ],
+      "scores_630": [
+        574,
+        572,
+        566
+      ],
+      "avg_630": 570.7,
+      "quota_control_line_630": 550.7,
+      "formula": "avg(2023-2025 AC线_630) - 20"
+    },
+    {
+      "school_id": "sdfs",
+      "years_used": [
+        2023,
+        2024,
+        2025
+      ],
+      "scores_630": [
+        586,
+        576,
+        579
+      ],
+      "avg_630": 580.3,
+      "quota_control_line_630": 560.3,
+      "formula": "avg(2023-2025 AC线_630) - 20"
+    },
+    {
+      "school_id": "szgz",
+      "years_used": [
+        2023,
+        2024,
+        2025
+      ],
+      "scores_630": [
+        591,
+        584,
+        588
+      ],
+      "avg_630": 587.7,
+      "quota_control_line_630": 567.7,
+      "formula": "avg(2023-2025 AC线_630) - 20"
+    },
+    {
+      "school_id": "szgzdx",
+      "years_used": [
+        2023,
+        2024,
+        2025
+      ],
+      "scores_630": [
+        572,
+        559,
+        558
+      ],
+      "avg_630": 563,
+      "quota_control_line_630": 543,
+      "formula": "avg(2023-2025 AC线_630) - 20"
+    },
+    {
+      "school_id": "szms",
+      "years_used": [
+        2023,
+        2024,
+        2025
+      ],
+      "scores_630": [
+        593,
+        586,
+        593
+      ],
+      "avg_630": 590.7,
+      "quota_control_line_630": 570.7,
+      "formula": "avg(2023-2025 AC线_630) - 20"
+    },
+    {
+      "school_id": "szsy",
+      "years_used": [
+        2023,
+        2024,
+        2025
+      ],
+      "scores_630": [
+        592,
+        586,
+        589
+      ],
+      "avg_630": 589,
+      "quota_control_line_630": 569,
+      "formula": "avg(2023-2025 AC线_630) - 20"
+    },
+    {
+      "school_id": "szsygm",
+      "years_used": [
+        2023,
+        2024,
+        2025
+      ],
+      "scores_630": [
+        575,
+        561,
+        559
+      ],
+      "avg_630": 565,
+      "quota_control_line_630": 545,
+      "formula": "avg(2023-2025 AC线_630) - 20"
+    },
+    {
+      "school_id": "szwgy",
+      "years_used": [
+        2023,
+        2024,
+        2025
+      ],
+      "scores_630": [
+        591,
+        584,
+        587
+      ],
+      "avg_630": 587.3,
+      "quota_control_line_630": 567.3,
+      "formula": "avg(2023-2025 AC线_630) - 20"
+    },
+    {
+      "school_id": "szwgylh",
+      "years_used": [
+        2023,
+        2024,
+        2025
+      ],
+      "scores_630": [
+        573,
+        561,
+        558
+      ],
+      "avg_630": 564,
+      "quota_control_line_630": 544,
+      "formula": "avg(2023-2025 AC线_630) - 20"
+    },
+    {
+      "school_id": "xazx",
+      "years_used": [
+        2023,
+        2024,
+        2025
+      ],
+      "scores_630": [
+        572,
+        558,
+        560
+      ],
+      "avg_630": 563.3,
+      "quota_control_line_630": 543.3,
+      "formula": "avg(2023-2025 AC线_630) - 20"
+    },
+    {
+      "school_id": "yczx",
+      "years_used": [
+        2023,
+        2024,
+        2025
+      ],
+      "scores_630": [
+        586,
+        577,
+        580
+      ],
+      "avg_630": 581,
+      "quota_control_line_630": 561,
+      "formula": "avg(2023-2025 AC线_630) - 20"
+    }
+  ]
+}

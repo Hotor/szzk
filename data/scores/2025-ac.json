@@ -1,0 +1,493 @@
+{
+  "meta": {
+    "year": 2025,
+    "category": "AC",
+    "batch": "第一批",
+    "score_scale": 610,
+    "source_note": "https://www.zsfsx.com/post/1688.html",
+    "fetched_at": "2026-05-17",
+    "count": 32
+  },
+  "scores": [
+    {
+      "school_id": "bazx",
+      "year": 2025,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://www.zsfsx.com/post/1688.html",
+      "fetched_at": "2026-05-17",
+      "score_boarding": 564,
+      "score_day": 562,
+      "score_630_equiv": {
+        "score_boarding": 582,
+        "score_day": 580
+      }
+    },
+    {
+      "school_id": "bjsdfz",
+      "year": 2025,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://www.zsfsx.com/post/1688.html",
+      "fetched_at": "2026-05-17",
+      "score_boarding": 558,
+      "score_day": 556,
+      "score_630_equiv": {
+        "score_boarding": 576,
+        "score_day": 574
+      }
+    },
+    {
+      "school_id": "bjzx",
+      "year": 2025,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://www.zsfsx.com/post/1688.html",
+      "fetched_at": "2026-05-17",
+      "score_boarding": 462,
+      "score_day": 462,
+      "score_630_equiv": {
+        "score_boarding": 477,
+        "score_day": 477
+      }
+    },
+    {
+      "school_id": "cyzx",
+      "year": 2025,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://www.zsfsx.com/post/1688.html",
+      "fetched_at": "2026-05-17",
+      "score_boarding": 551,
+      "score_day": 549,
+      "score_630_equiv": {
+        "score_boarding": 569,
+        "score_day": 567
+      }
+    },
+    {
+      "school_id": "desy",
+      "year": 2025,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://www.zsfsx.com/post/1688.html",
+      "fetched_at": "2026-05-17",
+      "score_boarding": 554,
+      "score_day": 552,
+      "score_630_equiv": {
+        "score_boarding": 572,
+        "score_day": 570
+      }
+    },
+    {
+      "school_id": "desy2",
+      "year": 2025,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://www.zsfsx.com/post/1688.html",
+      "fetched_at": "2026-05-17",
+      "score_boarding": 548,
+      "score_day": 546,
+      "score_630_equiv": {
+        "score_boarding": 566,
+        "score_day": 564
+      }
+    },
+    {
+      "school_id": "deyw",
+      "year": 2025,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://www.zsfsx.com/post/1688.html",
+      "fetched_at": "2026-05-17",
+      "score_boarding": 525,
+      "score_day": 523,
+      "score_630_equiv": {
+        "score_boarding": 542,
+        "score_day": 540
+      }
+    },
+    {
+      "school_id": "ftzx",
+      "year": 2025,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://www.zsfsx.com/post/1688.html",
+      "fetched_at": "2026-05-17",
+      "score_boarding": 521,
+      "score_day": 519,
+      "score_630_equiv": {
+        "score_boarding": 538,
+        "score_day": 536
+      }
+    },
+    {
+      "school_id": "gdss",
+      "year": 2025,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://www.zsfsx.com/post/1688.html",
+      "fetched_at": "2026-05-17",
+      "score_boarding": 541,
+      "score_day": 539,
+      "score_630_equiv": {
+        "score_boarding": 559,
+        "score_day": 557
+      }
+    },
+    {
+      "school_id": "hlzx",
+      "year": 2025,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://www.zsfsx.com/post/1688.html",
+      "fetched_at": "2026-05-17",
+      "score_boarding": 565,
+      "score_day": 564,
+      "score_630_equiv": {
+        "score_boarding": 584,
+        "score_day": 582
+      }
+    },
+    {
+      "school_id": "hqzx",
+      "year": 2025,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://www.zsfsx.com/post/1688.html",
+      "fetched_at": "2026-05-17",
+      "score_boarding": 532,
+      "score_day": 530,
+      "score_630_equiv": {
+        "score_boarding": 549,
+        "score_day": 547
+      }
+    },
+    {
+      "school_id": "hszx",
+      "year": 2025,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://www.zsfsx.com/post/1688.html",
+      "fetched_at": "2026-05-17",
+      "score_boarding": 542,
+      "score_day": 540,
+      "score_630_equiv": {
+        "score_boarding": 560,
+        "score_day": 558
+      }
+    },
+    {
+      "school_id": "kxgd",
+      "year": 2025,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://www.zsfsx.com/post/1688.html",
+      "fetched_at": "2026-05-17",
+      "score_boarding": 560,
+      "score_day": 558,
+      "score_630_equiv": {
+        "score_boarding": 578,
+        "score_day": 576
+      }
+    },
+    {
+      "school_id": "kxgdlg",
+      "year": 2025,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://www.zsfsx.com/post/1688.html",
+      "fetched_at": "2026-05-17",
+      "score_boarding": 537,
+      "score_day": 535,
+      "score_630_equiv": {
+        "score_boarding": 555,
+        "score_day": 553
+      }
+    },
+    {
+      "school_id": "lcgz",
+      "year": 2025,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://www.zsfsx.com/post/1688.html",
+      "fetched_at": "2026-05-17",
+      "score_boarding": 550,
+      "score_day": 548,
+      "score_630_equiv": {
+        "score_boarding": 568,
+        "score_day": 566
+      }
+    },
+    {
+      "school_id": "lhgj",
+      "year": 2025,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://www.zsfsx.com/post/1688.html",
+      "fetched_at": "2026-05-17",
+      "score_boarding": 545,
+      "score_day": 543,
+      "score_630_equiv": {
+        "score_boarding": 563,
+        "score_day": 561
+      }
+    },
+    {
+      "school_id": "msxx",
+      "year": 2025,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://www.zsfsx.com/post/1688.html",
+      "fetched_at": "2026-05-17",
+      "score_boarding": 459,
+      "score_day": 459,
+      "score_630_equiv": {
+        "score_boarding": 474,
+        "score_day": 474
+      }
+    },
+    {
+      "school_id": "nfkd",
+      "year": 2025,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://www.zsfsx.com/post/1688.html",
+      "fetched_at": "2026-05-17",
+      "score_boarding": 556,
+      "score_day": 552,
+      "score_630_equiv": {
+        "score_boarding": 574,
+        "score_day": 570
+      }
+    },
+    {
+      "school_id": "nswgy",
+      "year": 2025,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://www.zsfsx.com/post/1688.html",
+      "fetched_at": "2026-05-17",
+      "score_boarding": 556,
+      "score_day": 554,
+      "score_630_equiv": {
+        "score_boarding": 574,
+        "score_day": 572
+      }
+    },
+    {
+      "school_id": "ntzx",
+      "year": 2025,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://www.zsfsx.com/post/1688.html",
+      "fetched_at": "2026-05-17",
+      "score_boarding": 531,
+      "score_day": 529,
+      "score_630_equiv": {
+        "score_boarding": 548,
+        "score_day": 546
+      }
+    },
+    {
+      "school_id": "pgzx",
+      "year": 2025,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://www.zsfsx.com/post/1688.html",
+      "fetched_at": "2026-05-17",
+      "score_boarding": 508,
+      "score_day": 506,
+      "score_630_equiv": {
+        "score_boarding": 525,
+        "score_day": 523
+      }
+    },
+    {
+      "school_id": "rdzx",
+      "year": 2025,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://www.zsfsx.com/post/1688.html",
+      "fetched_at": "2026-05-17",
+      "score_boarding": 548,
+      "score_day": 546,
+      "score_630_equiv": {
+        "score_boarding": 566,
+        "score_day": 564
+      }
+    },
+    {
+      "school_id": "sdfs",
+      "year": 2025,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://www.zsfsx.com/post/1688.html",
+      "fetched_at": "2026-05-17",
+      "score_boarding": 561,
+      "score_day": 559,
+      "score_630_equiv": {
+        "score_boarding": 579,
+        "score_day": 577
+      }
+    },
+    {
+      "school_id": "szgz",
+      "year": 2025,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://www.zsfsx.com/post/1688.html",
+      "fetched_at": "2026-05-17",
+      "score_boarding": 569,
+      "score_day": 568,
+      "score_630_equiv": {
+        "score_boarding": 588,
+        "score_day": 587
+      }
+    },
+    {
+      "school_id": "szgzdx",
+      "year": 2025,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://www.zsfsx.com/post/1688.html",
+      "fetched_at": "2026-05-17",
+      "score_boarding": 540,
+      "score_day": 538,
+      "score_630_equiv": {
+        "score_boarding": 558,
+        "score_day": 556
+      }
+    },
+    {
+      "school_id": "szms",
+      "year": 2025,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://www.zsfsx.com/post/1688.html",
+      "fetched_at": "2026-05-17",
+      "score_boarding": 574,
+      "score_day": 570,
+      "score_630_equiv": {
+        "score_boarding": 593,
+        "score_day": 589
+      }
+    },
+    {
+      "school_id": "szsy",
+      "year": 2025,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://www.zsfsx.com/post/1688.html",
+      "fetched_at": "2026-05-17",
+      "score_boarding": 570,
+      "score_day": 569,
+      "score_630_equiv": {
+        "score_boarding": 589,
+        "score_day": 588
+      }
+    },
+    {
+      "school_id": "szsygm",
+      "year": 2025,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://www.zsfsx.com/post/1688.html",
+      "fetched_at": "2026-05-17",
+      "score_boarding": 541,
+      "score_day": 539,
+      "score_630_equiv": {
+        "score_boarding": 559,
+        "score_day": 557
+      }
+    },
+    {
+      "school_id": "szwgy",
+      "year": 2025,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://www.zsfsx.com/post/1688.html",
+      "fetched_at": "2026-05-17",
+      "score_boarding": 568,
+      "score_day": 566,
+      "score_630_equiv": {
+        "score_boarding": 587,
+        "score_day": 585
+      }
+    },
+    {
+      "school_id": "szwgylh",
+      "year": 2025,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://www.zsfsx.com/post/1688.html",
+      "fetched_at": "2026-05-17",
+      "score_boarding": 540,
+      "score_day": 538,
+      "score_630_equiv": {
+        "score_boarding": 558,
+        "score_day": 556
+      }
+    },
+    {
+      "school_id": "xazx",
+      "year": 2025,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://www.zsfsx.com/post/1688.html",
+      "fetched_at": "2026-05-17",
+      "score_boarding": 542,
+      "score_day": 540,
+      "score_630_equiv": {
+        "score_boarding": 560,
+        "score_day": 558
+      }
+    },
+    {
+      "school_id": "yczx",
+      "year": 2025,
+      "category": "AC",
+      "batch": "第一批",
+      "score_scale": 610,
+      "source_url": "https://www.zsfsx.com/post/1688.html",
+      "fetched_at": "2026-05-17",
+      "score_boarding": 562,
+      "score_day": 560,
+      "score_630_equiv": {
+        "score_boarding": 580,
+        "score_day": 578
+      }
+    }
+  ]
+}

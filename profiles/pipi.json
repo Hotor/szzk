@@ -1,0 +1,58 @@
+{
+  "name": "皮皮",
+  "exam_year": 2026,
+  "candidate_category": "AC",
+  "quota_eligible": true,
+  "junior_school": "请填写就读初中全称（用于名额分配到校计划核对）",
+  "grade": "初三下",
+  "score_estimates_630": {
+    "conservative": 561,
+    "baseline": 576,
+    "optimistic": 591,
+    "note": "示例三档（630分制），请根据皮皮最新模考调整；保守/基准/乐观对应约548/563/578（610制）"
+  },
+  "mock_exams": [
+    {
+      "name": "示例：2026年4月区模考",
+      "date": "2026-04-00",
+      "scale": 610,
+      "total": null,
+      "subjects": {
+        "chinese": null,
+        "math": null,
+        "english": null,
+        "physics_chemistry": null,
+        "history": null,
+        "morality": null,
+        "pe": null
+      },
+      "grades": {
+        "chinese": "",
+        "math": "",
+        "english": "",
+        "physics_chemistry": "",
+        "history": "",
+        "morality": "",
+        "pe": ""
+      },
+      "includes_pe_and_experiment": true,
+      "rank_hint": "年级排名或百分比，选填",
+      "notes": "删除本示例条目，填入真实模考"
+    }
+  ],
+  "usual_grades": "平时成绩稳定区间、优势学科、薄弱学科（文字描述）",
+  "constraints": {
+    "preferred_districts": [],
+    "boarding_preference": "住宿优先",
+    "max_commute_minutes": null,
+    "consider_private_backup": true,
+    "consider_vocational_backup": false,
+    "autonomous_enrollment": false
+  },
+  "targets": {
+    "reach": ["szms", "szsy", "szgz", "szwgy"],
+    "match": ["hlzx", "bazx", "yczx", "kxgd"],
+    "safe": ["desy", "lcgz", "xazx"]
+  },
+  "updated_at": "2026-05-17"
+}
