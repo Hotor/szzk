@@ -12,7 +12,7 @@
 
 | 年份 | 参考页面 | 本地文件 |
 |------|----------|----------|
-| 2025 AC | [分数线网](https://www.zsfsx.com/post/1688.html)、[本地宝](http://sz.bendibao.com/edu/2022726/895410.shtm) | `data/scores/2025-ac.json` |
+| 2025 AC | [深圳招考办官方公告（图片）](https://szeb.sz.gov.cn/szzkw/zkgg/zkxx/content/post_12297643.html) | `data/scores/2025-ac-official-extracted.json`（提取源） → `data/scores/2025-ac.json`（生成结果） |
 | 2024 AC | [100hsl 表格](http://www.100hsl.com/zhongkao/wz_5173.html) | `data/scores/2024-ac.json` |
 | 2023 AC | [本地宝](https://sz.bendibao.com/edu/2023727/924125.shtm) | `data/scores/2023-ac.json` |
 

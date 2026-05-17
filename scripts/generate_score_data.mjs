@@ -34,16 +34,13 @@ const SCORES_2024 = {
   bjzx: 450, msxx: 442,
 };
 
-const SCORES_2025 = {
-  szms: [574, 570], szsy: [570, 569], szgz: [569, 568], szwgy: [568, 566],
-  hlzx: [565, 564], bazx: [564, 562], yczx: [562, 560], sdfs: [561, 559],
-  kxgd: [560, 558], bjsdfz: [558, 556], nswgy: [556, 554], nfkd: [556, 552],
-  desy: [554, 552], lcgz: [550, 548], cyzx: [551, 549], desy2: [548, 546],
-  hqzx: [532, 530], ntzx: [531, 529], xazx: [542, 540], deyw: [525, 523],
-  szgzdx: [540, 538], gdss: [541, 539], kxgdlg: [537, 535], szsygm: [541, 539],
-  rdzx: [548, 546], lhgj: [545, 543], hszx: [542, 540], szwgylh: [540, 538],
-  ftzx: [521, 519], pgzx: [508, 506], bjzx: [462, 462], msxx: [459, 459],
-};
+const SCORES_2025_OFFICIAL = JSON.parse(
+  readFileSync(join(ROOT, "data", "scores", "2025-ac-official-extracted.json"), "utf8")
+);
+
+const SCORES_2025 = Object.fromEntries(
+  SCORES_2025_OFFICIAL.scores.map((s) => [s.school_id, [s.score_boarding, s.score_day]])
+);
 
 const SOURCES = {
   2023: "https://sz.bendibao.com/edu/2023727/924125.shtm",
@@ -129,12 +126,13 @@ function makeRecord(schoolId, year, val, source, category = "AC") {
   return rec;
 }
 
-function writeYear(year, mapping, category = "AC") {
+function writeYear(year, mapping, category = "AC", sourceOverride = null) {
   const cat = category.toLowerCase();
+  const source = sourceOverride ?? SOURCES[year];
   const scores = Object.entries(mapping)
     .filter(([, v]) => v != null)
     .sort(([a], [b]) => a.localeCompare(b))
-    .map(([id, v]) => makeRecord(id, year, v, SOURCES[year], category));
+    .map(([id, v]) => makeRecord(id, year, v, source, category));
   const path = join(ROOT, "data", "scores", `${year}-${cat}.json`);
   writeFileSync(
     path,
@@ -145,7 +143,7 @@ function writeYear(year, mapping, category = "AC") {
           category,
           batch: "第一批",
           score_scale: 610,
-          source_note: SOURCES[year],
+          source_note: source,
           fetched_at: FETCHED,
           count: scores.length,
         },
@@ -182,7 +180,7 @@ writeSchoolsCatalog();
 mkdirSync(join(ROOT, "data", "scores"), { recursive: true });
 writeYear(2023, SCORES_2023, "AC");
 writeYear(2024, SCORES_2024, "AC");
-writeYear(2025, SCORES_2025, "AC");
+writeYear(2025, SCORES_2025, "AC", SCORES_2025_OFFICIAL.meta.official_source_url);
 writeYear(2023, SCORES_2023_D, "D");
 writeYear(2024, SCORES_2024_D, "D");
 writeYear(2025, SCORES_2025_D, "D");

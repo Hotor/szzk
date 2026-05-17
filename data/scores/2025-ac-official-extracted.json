@@ -1,0 +1,175 @@
+{
+  "meta": {
+    "year": 2025,
+    "category": "AC",
+    "batch": "第一批",
+    "score_scale": 610,
+    "official_source_url": "https://szeb.sz.gov.cn/szzkw/zkgg/zkxx/content/post_12297643.html",
+    "source_format": "image",
+    "extraction_method": "manual_transcription",
+    "fetched_at": "2026-05-17",
+    "count": 32
+  },
+  "scores": [
+    {
+      "school_id": "bazx",
+      "score_boarding": 564,
+      "score_day": 562
+    },
+    {
+      "school_id": "bjsdfz",
+      "score_boarding": 558,
+      "score_day": 556
+    },
+    {
+      "school_id": "bjzx",
+      "score_boarding": 462,
+      "score_day": 462
+    },
+    {
+      "school_id": "cyzx",
+      "score_boarding": 551,
+      "score_day": 549
+    },
+    {
+      "school_id": "desy",
+      "score_boarding": 554,
+      "score_day": 552
+    },
+    {
+      "school_id": "desy2",
+      "score_boarding": 548,
+      "score_day": 546
+    },
+    {
+      "school_id": "deyw",
+      "score_boarding": 525,
+      "score_day": 523
+    },
+    {
+      "school_id": "ftzx",
+      "score_boarding": 521,
+      "score_day": 519
+    },
+    {
+      "school_id": "gdss",
+      "score_boarding": 541,
+      "score_day": 539
+    },
+    {
+      "school_id": "hlzx",
+      "score_boarding": 565,
+      "score_day": 564
+    },
+    {
+      "school_id": "hqzx",
+      "score_boarding": 532,
+      "score_day": 530
+    },
+    {
+      "school_id": "hszx",
+      "score_boarding": 542,
+      "score_day": 540
+    },
+    {
+      "school_id": "kxgd",
+      "score_boarding": 560,
+      "score_day": 558
+    },
+    {
+      "school_id": "kxgdlg",
+      "score_boarding": 537,
+      "score_day": 535
+    },
+    {
+      "school_id": "lcgz",
+      "score_boarding": 550,
+      "score_day": 548
+    },
+    {
+      "school_id": "lhgj",
+      "score_boarding": 545,
+      "score_day": 543
+    },
+    {
+      "school_id": "msxx",
+      "score_boarding": 459,
+      "score_day": 459
+    },
+    {
+      "school_id": "nfkd",
+      "score_boarding": 556,
+      "score_day": 552
+    },
+    {
+      "school_id": "nswgy",
+      "score_boarding": 556,
+      "score_day": 554
+    },
+    {
+      "school_id": "ntzx",
+      "score_boarding": 531,
+      "score_day": 529
+    },
+    {
+      "school_id": "pgzx",
+      "score_boarding": 508,
+      "score_day": 506
+    },
+    {
+      "school_id": "rdzx",
+      "score_boarding": 548,
+      "score_day": 546
+    },
+    {
+      "school_id": "sdfs",
+      "score_boarding": 561,
+      "score_day": 559
+    },
+    {
+      "school_id": "szgz",
+      "score_boarding": 569,
+      "score_day": 568
+    },
+    {
+      "school_id": "szgzdx",
+      "score_boarding": 540,
+      "score_day": 538
+    },
+    {
+      "school_id": "szms",
+      "score_boarding": 574,
+      "score_day": 570
+    },
+    {
+      "school_id": "szsy",
+      "score_boarding": 570,
+      "score_day": 569
+    },
+    {
+      "school_id": "szsygm",
+      "score_boarding": 541,
+      "score_day": 539
+    },
+    {
+      "school_id": "szwgy",
+      "score_boarding": 568,
+      "score_day": 566
+    },
+    {
+      "school_id": "szwgylh",
+      "score_boarding": 540,
+      "score_day": 538
+    },
+    {
+      "school_id": "xazx",
+      "score_boarding": 542,
+      "score_day": 540
+    },
+    {
+      "school_id": "yczx",
+      "score_boarding": 562,
+      "score_day": 560
+    }
+  ]
+}
