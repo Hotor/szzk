@@ -30,10 +30,10 @@
       "scores_630": [
         581,
         574,
-        576
+        580
       ],
-      "avg_630": 577,
-      "quota_control_line_630": 557,
+      "avg_630": 578.3,
+      "quota_control_line_630": 558.3,
       "formula": "avg(2023-2025 AC线_630) - 20"
     },
     {
@@ -45,11 +45,11 @@
       ],
       "scores_630": [
         471,
-        465,
+        460,
         477
       ],
-      "avg_630": 471,
-      "quota_control_line_630": 451,
+      "avg_630": 469.3,
+      "quota_control_line_630": 449.3,
       "formula": "avg(2023-2025 AC线_630) - 20"
     },
     {
@@ -62,10 +62,10 @@
       "scores_630": [
         577,
         566,
-        569
+        575
       ],
-      "avg_630": 570.7,
-      "quota_control_line_630": 550.7,
+      "avg_630": 572.7,
+      "quota_control_line_630": 552.7,
       "formula": "avg(2023-2025 AC线_630) - 20"
     },
     {
@@ -78,10 +78,10 @@
       "scores_630": [
         579,
         569,
-        572
+        575
       ],
-      "avg_630": 573.3,
-      "quota_control_line_630": 553.3,
+      "avg_630": 574.3,
+      "quota_control_line_630": 554.3,
       "formula": "avg(2023-2025 AC线_630) - 20"
     },
     {
@@ -94,10 +94,10 @@
       "scores_630": [
         576,
         566,
-        566
+        568
       ],
-      "avg_630": 569.3,
-      "quota_control_line_630": 549.3,
+      "avg_630": 570,
+      "quota_control_line_630": 550,
       "formula": "avg(2023-2025 AC线_630) - 20"
     },
     {
@@ -110,10 +110,10 @@
       "scores_630": [
         559,
         540,
-        542
+        547
       ],
-      "avg_630": 547,
-      "quota_control_line_630": 527,
+      "avg_630": 548.7,
+      "quota_control_line_630": 528.7,
       "formula": "avg(2023-2025 AC线_630) - 20"
     },
     {
@@ -126,10 +126,10 @@
       "scores_630": [
         556,
         540,
-        538
+        549
       ],
-      "avg_630": 544.7,
-      "quota_control_line_630": 524.7,
+      "avg_630": 548.3,
+      "quota_control_line_630": 528.3,
       "formula": "avg(2023-2025 AC线_630) - 20"
     },
     {
@@ -142,10 +142,10 @@
       "scores_630": [
         572,
         560,
-        559
+        567
       ],
-      "avg_630": 563.7,
-      "quota_control_line_630": 543.7,
+      "avg_630": 566.3,
+      "quota_control_line_630": 546.3,
       "formula": "avg(2023-2025 AC线_630) - 20"
     },
     {
@@ -174,10 +174,10 @@
       "scores_630": [
         565,
         547,
-        549
+        554
       ],
-      "avg_630": 553.7,
-      "quota_control_line_630": 533.7,
+      "avg_630": 555.3,
+      "quota_control_line_630": 535.3,
       "formula": "avg(2023-2025 AC线_630) - 20"
     },
     {
@@ -189,11 +189,11 @@
       ],
       "scores_630": [
         562,
-        562,
-        560
+        546,
+        555
       ],
-      "avg_630": 561.3,
-      "quota_control_line_630": 541.3,
+      "avg_630": 554.3,
+      "quota_control_line_630": 534.3,
       "formula": "avg(2023-2025 AC线_630) - 20"
     },
     {
@@ -222,10 +222,10 @@
       "scores_630": [
         570,
         556,
-        555
+        563
       ],
-      "avg_630": 560.3,
-      "quota_control_line_630": 540.3,
+      "avg_630": 563,
+      "quota_control_line_630": 543,
       "formula": "avg(2023-2025 AC线_630) - 20"
     },
     {
@@ -237,11 +237,11 @@
       ],
       "scores_630": [
         578,
-        557,
-        568
+        568,
+        575
       ],
-      "avg_630": 567.7,
-      "quota_control_line_630": 547.7,
+      "avg_630": 573.7,
+      "quota_control_line_630": 553.7,
       "formula": "avg(2023-2025 AC线_630) - 20"
     },
     {
@@ -253,11 +253,11 @@
       ],
       "scores_630": [
         575,
-        565,
-        563
+        564,
+        571
       ],
-      "avg_630": 567.7,
-      "quota_control_line_630": 547.7,
+      "avg_630": 570,
+      "quota_control_line_630": 550,
       "formula": "avg(2023-2025 AC线_630) - 20"
     },
     {
@@ -302,10 +302,10 @@
       "scores_630": [
         579,
         569,
-        574
+        577
       ],
-      "avg_630": 574,
-      "quota_control_line_630": 554,
+      "avg_630": 575,
+      "quota_control_line_630": 555,
       "formula": "avg(2023-2025 AC线_630) - 20"
     },
     {
@@ -318,10 +318,10 @@
       "scores_630": [
         567,
         550,
-        548
+        559
       ],
-      "avg_630": 555,
-      "quota_control_line_630": 535,
+      "avg_630": 558.7,
+      "quota_control_line_630": 538.7,
       "formula": "avg(2023-2025 AC线_630) - 20"
     },
     {
@@ -333,11 +333,11 @@
       ],
       "scores_630": [
         536,
-        527,
-        525
+        521,
+        536
       ],
-      "avg_630": 529.3,
-      "quota_control_line_630": 509.3,
+      "avg_630": 531,
+      "quota_control_line_630": 511,
       "formula": "avg(2023-2025 AC线_630) - 20"
     },
     {
@@ -349,11 +349,11 @@
       ],
       "scores_630": [
         574,
-        572,
-        566
+        563,
+        571
       ],
-      "avg_630": 570.7,
-      "quota_control_line_630": 550.7,
+      "avg_630": 569.3,
+      "quota_control_line_630": 549.3,
       "formula": "avg(2023-2025 AC线_630) - 20"
     },
     {
@@ -366,10 +366,10 @@
       "scores_630": [
         586,
         576,
-        579
+        580
       ],
-      "avg_630": 580.3,
-      "quota_control_line_630": 560.3,
+      "avg_630": 580.7,
+      "quota_control_line_630": 560.7,
       "formula": "avg(2023-2025 AC线_630) - 20"
     },
     {
@@ -398,10 +398,10 @@
       "scores_630": [
         572,
         559,
-        558
+        566
       ],
-      "avg_630": 563,
-      "quota_control_line_630": 543,
+      "avg_630": 565.7,
+      "quota_control_line_630": 545.7,
       "formula": "avg(2023-2025 AC线_630) - 20"
     },
     {
@@ -446,10 +446,10 @@
       "scores_630": [
         575,
         561,
-        559
+        567
       ],
-      "avg_630": 565,
-      "quota_control_line_630": 545,
+      "avg_630": 567.7,
+      "quota_control_line_630": 547.7,
       "formula": "avg(2023-2025 AC线_630) - 20"
     },
     {
@@ -478,10 +478,10 @@
       "scores_630": [
         573,
         561,
-        558
+        567
       ],
-      "avg_630": 564,
-      "quota_control_line_630": 544,
+      "avg_630": 567,
+      "quota_control_line_630": 547,
       "formula": "avg(2023-2025 AC线_630) - 20"
     },
     {
@@ -494,10 +494,10 @@
       "scores_630": [
         572,
         558,
-        560
+        565
       ],
-      "avg_630": 563.3,
-      "quota_control_line_630": 543.3,
+      "avg_630": 565,
+      "quota_control_line_630": 545,
       "formula": "avg(2023-2025 AC线_630) - 20"
     },
     {
@@ -510,10 +510,10 @@
       "scores_630": [
         586,
         577,
-        580
+        582
       ],
-      "avg_630": 581,
-      "quota_control_line_630": 561,
+      "avg_630": 581.7,
+      "quota_control_line_630": 561.7,
       "formula": "avg(2023-2025 AC线_630) - 20"
     }
   ]
