@@ -1,10 +1,15 @@
-import { writeFileSync, mkdirSync, readFileSync, cpSync } from "fs";
+import { writeFileSync, mkdirSync, readFileSync, cpSync, existsSync } from "fs";
 import { dirname, join } from "path";
 import { fileURLToPath } from "url";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, "..");
-const FETCHED = "2026-05-17";
+const FETCHED = new Date().toISOString().slice(0, 10);
+const SOURCES_ROOT = join(ROOT, "data", "scores", "sources");
+const ADJ_ROOT = join(ROOT, "data", "scores", "adjudication");
+const REGISTRY = JSON.parse(
+  readFileSync(join(__dirname, "score_source_registry.json"), "utf8")
+);
 
 const to630 = (s) => (s == null ? null : Math.round((s * 630) / 610));
 
@@ -16,40 +21,94 @@ const equiv = (rec) => {
   return o;
 };
 
-function loadOfficialAc(year) {
-  const data = JSON.parse(
-    readFileSync(
-      join(ROOT, "data", "scores", `${year}-ac-official-extracted.json`),
-      "utf8"
-    )
+function defaultAutoSourceId(year) {
+  const sources = REGISTRY.years[String(year)]?.sources ?? [];
+  const auto = sources.find((s) => s.kind === "auto");
+  return auto?.id ?? sources[0]?.id;
+}
+
+function loadSourceFile(year, sourceId) {
+  const path = join(SOURCES_ROOT, String(year), `${sourceId}.json`);
+  if (!existsSync(path)) {
+    throw new Error(`缺少来源文件: ${path}，请先运行 python3 scripts/fetch_score_sources.py`);
+  }
+  return JSON.parse(readFileSync(path, "utf8"));
+}
+
+function sourceToMapping(data) {
+  return Object.fromEntries(
+    data.scores
+      .filter((s) => s.school_id)
+      .map((s) => {
+        const boarding = s.score_boarding ?? s.score_day ?? s.score;
+        const day = s.score_day ?? s.score_boarding ?? s.score;
+        return [s.school_id, [boarding, day]];
+      })
   );
+}
+
+function loadAdjudication(year) {
+  const path = join(ADJ_ROOT, `${year}-ac.json`);
+  if (!existsSync(path)) return null;
+  return JSON.parse(readFileSync(path, "utf8"));
+}
+
+/** 合并裁定：decisions 覆盖，其余从 default_source 填充 */
+function buildMappingFromAdjudication(year, adj) {
+  const defaultId = adj.meta?.default_source_id ?? defaultAutoSourceId(year);
+  const base = loadSourceFile(year, defaultId);
+  const mapping = sourceToMapping(base);
+  for (const d of adj.decisions ?? []) {
+    if (!d.school_id) continue;
+    mapping[d.school_id] = [
+      d.score_boarding ?? d.score ?? mapping[d.school_id]?.[0],
+      d.score_day ?? d.score_boarding ?? d.score ?? mapping[d.school_id]?.[1],
+    ];
+  }
   return {
-    meta: data.meta,
-    mapping: Object.fromEntries(
-      data.scores
-        .filter((s) => s.school_id)
-        .map((s) => {
-          const boarding = s.score_boarding ?? s.score_day;
-          const day = s.score_day ?? s.score_boarding;
-          return [s.school_id, [boarding, day]];
-        })
-    ),
+    mapping,
+    sourceUrl: base.meta.official_url,
+    provenance: `adjudication:${adj.meta.status}, base=${defaultId}`,
   };
 }
 
-const OFFICIAL_2023 = loadOfficialAc(2023);
-const OFFICIAL_2024 = loadOfficialAc(2024);
-const OFFICIAL_2025 = loadOfficialAc(2025);
+function loadResolvedAc(year) {
+  const adj = loadAdjudication(year);
+  if (adj?.meta?.status === "approved") {
+    return buildMappingFromAdjudication(year, adj);
+  }
+  if (adj?.meta?.status === "draft") {
+    console.warn(
+      `WARN ${year}-ac 裁定文件为 draft，未批准；暂用默认自动来源 ${defaultAutoSourceId(year)}`
+    );
+  }
+  const sourceId = defaultAutoSourceId(year);
+  const data = loadSourceFile(year, sourceId);
+  if (data.meta?.status !== "ok") {
+    console.warn(
+      `WARN ${year}/${sourceId} status=${data.meta?.status}，数据可能不完整`
+    );
+  }
+  return {
+    mapping: sourceToMapping(data),
+    sourceUrl: data.meta.official_url ?? data.meta.source_url,
+    provenance: `source:${sourceId}`,
+  };
+}
 
-const SCORES_2023 = OFFICIAL_2023.mapping;
-const SCORES_2024 = OFFICIAL_2024.mapping;
-const SCORES_2025 = OFFICIAL_2025.mapping;
+const AC_2023 = loadResolvedAc(2023);
+const AC_2024 = loadResolvedAc(2024);
+const AC_2025 = loadResolvedAc(2025);
 
-/** D / ACD 类暂未建 official-extracted，仍用整理分 */
-const SOURCES = {
+const SCORES_2023 = AC_2023.mapping;
+const SCORES_2024 = AC_2024.mapping;
+const SCORES_2025 = AC_2025.mapping;
+
+/** D / ACD 类暂未分来源采集，仍用整理分 */
+const D_SOURCE_BY_YEAR = {
   2023: "https://sz.bendibao.com/edu/2023727/924125.shtm",
   2024: "http://www.100hsl.com/zhongkao/wz_5173.html",
-  2025: OFFICIAL_2025.meta.official_source_url,
+  2025: REGISTRY.years["2025"].official_url,
 };
 
 const VOCATIONAL_SCHOOLS = [
@@ -132,7 +191,7 @@ function makeRecord(schoolId, year, val, source, category = "AC") {
 
 function writeYear(year, mapping, category = "AC", sourceOverride = null) {
   const cat = category.toLowerCase();
-  const source = sourceOverride ?? SOURCES[year];
+  const source = sourceOverride ?? D_SOURCE_BY_YEAR[year] ?? "";
   const scores = Object.entries(mapping)
     .filter(([, v]) => v != null)
     .sort(([a], [b]) => a.localeCompare(b))
@@ -182,14 +241,15 @@ function writeSchoolsCatalog() {
 
 writeSchoolsCatalog();
 mkdirSync(join(ROOT, "data", "scores"), { recursive: true });
-writeYear(2023, SCORES_2023, "AC", OFFICIAL_2023.meta.official_source_url);
-writeYear(2024, SCORES_2024, "AC", OFFICIAL_2024.meta.official_source_url);
-writeYear(2025, SCORES_2025, "AC", OFFICIAL_2025.meta.official_source_url);
-writeYear(2023, SCORES_2023_D, "D");
-writeYear(2024, SCORES_2024_D, "D");
-writeYear(2025, SCORES_2025_D, "D");
+writeYear(2023, SCORES_2023, "AC", AC_2023.sourceUrl);
+writeYear(2024, SCORES_2024, "AC", AC_2024.sourceUrl);
+writeYear(2025, SCORES_2025, "AC", AC_2025.sourceUrl);
+console.log("AC provenance:", AC_2023.provenance, AC_2024.provenance, AC_2025.provenance);
+writeYear(2023, SCORES_2023_D, "D", D_SOURCE_BY_YEAR[2023]);
+writeYear(2024, SCORES_2024_D, "D", D_SOURCE_BY_YEAR[2024]);
+writeYear(2025, SCORES_2025_D, "D", D_SOURCE_BY_YEAR[2025]);
 for (const year of [2023, 2024, 2025]) {
-  writeYear(year, VOCATIONAL_SCORES[year] ?? {}, "ACD");
+  writeYear(year, VOCATIONAL_SCORES[year] ?? {}, "ACD", D_SOURCE_BY_YEAR[year]);
 }
 
 // quota control lines

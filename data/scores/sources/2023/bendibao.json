@@ -1,0 +1,725 @@
+{
+  "meta": {
+    "year": 2023,
+    "category": "AC",
+    "batch": "第一批",
+    "subsection": "普通高中AC类",
+    "score_scale": 610,
+    "source_id": "bendibao",
+    "source_label": "深圳本地宝（HTML 表）",
+    "source_url": "https://sz.bendibao.com/edu/2023727/924125.shtm",
+    "official_url": "https://szeb.sz.gov.cn/szzkw/zkgg/zkxx/content/post_10741856.html",
+    "kind": "auto",
+    "status": "ok",
+    "extraction_method": "bendibao_table_parse",
+    "fetched_at": "2026-05-18",
+    "count": 84,
+    "mapped_school_id_count": 32
+  },
+  "scores": [
+    {
+      "seq": 1,
+      "name": "东北师范大学附属中学深圳学校（一）",
+      "score_boarding": 546,
+      "score_day": 546,
+      "scope": "面向全市招收AC类考生",
+      "district": "坪山区"
+    },
+    {
+      "seq": 2,
+      "name": "中国科学院深圳理工大学附属实验高级中学（一）",
+      "score_boarding": 542,
+      "score_day": 542,
+      "scope": "面向全市招收AC类考生",
+      "district": "光明区"
+    },
+    {
+      "seq": 3,
+      "name": "人大附中深圳学校（一）",
+      "score_boarding": 556,
+      "score_day": 556,
+      "school_id": "rdzx",
+      "scope": "面向全市招收AC类考生",
+      "district": "大鹏新区"
+    },
+    {
+      "seq": 4,
+      "name": "光明中学（一）",
+      "score_boarding": 482,
+      "score_day": 482,
+      "scope": "面向全市招收AC类考生",
+      "district": "光明区"
+    },
+    {
+      "seq": 5,
+      "name": "光明区高级中学（一）",
+      "score_boarding": 505,
+      "score_day": 505,
+      "scope": "面向全市招收AC类考生",
+      "district": "光明区"
+    },
+    {
+      "seq": 6,
+      "name": "北师大南山附属学校中学部（一）",
+      "score_boarding": 563,
+      "score_day": 563,
+      "school_id": "bjsdfz",
+      "scope": "面向全市招收AC类考生",
+      "district": "南山区"
+    },
+    {
+      "seq": 7,
+      "name": "华中师范大学龙岗附属中学 （一）",
+      "score_boarding": 550,
+      "score_day": 550,
+      "scope": "面向全市招收AC类考生",
+      "district": "龙岗区"
+    },
+    {
+      "seq": 8,
+      "name": "华侨城中学（一）",
+      "score_boarding": 547,
+      "score_day": 547,
+      "school_id": "hqzx",
+      "scope": "面向全市招收AC类考生",
+      "district": "南山区"
+    },
+    {
+      "seq": 9,
+      "name": "南头中学（一）",
+      "score_boarding": 549,
+      "score_day": 549,
+      "school_id": "ntzx",
+      "scope": "面向全市招收AC类考生",
+      "district": "南山区"
+    },
+    {
+      "seq": 10,
+      "name": "南方科技大学附属中学（一）",
+      "score_boarding": 561,
+      "score_day": 561,
+      "school_id": "nfkd",
+      "scope": "面向全市招收AC类考生",
+      "district": "宝安区"
+    },
+    {
+      "seq": 11,
+      "name": "坪山高级中学（一）",
+      "score_boarding": 493,
+      "score_day": 493,
+      "scope": "面向全市招收AC类考生",
+      "district": "坪山区"
+    },
+    {
+      "seq": 12,
+      "name": "宝安中学（集团）高中部（一）",
+      "score_boarding": 568,
+      "score_day": 568,
+      "school_id": "bazx",
+      "scope": "面向全市招收AC类考生",
+      "district": "宝安区"
+    },
+    {
+      "seq": 13,
+      "name": "宝安第一外国语学校（一）",
+      "score_boarding": 545,
+      "score_day": 545,
+      "scope": "面向全市招收AC类考生",
+      "district": "宝安区"
+    },
+    {
+      "seq": 14,
+      "name": "布吉中学（一）",
+      "score_boarding": 456,
+      "score_day": 456,
+      "school_id": "bjzx",
+      "scope": "面向全市招收AC类考生",
+      "district": "龙岗区"
+    },
+    {
+      "seq": 15,
+      "name": "布吉高级中学（一）",
+      "score_boarding": 476,
+      "score_day": 476,
+      "scope": "面向全市招收AC类考生",
+      "district": "龙岗区"
+    },
+    {
+      "seq": 16,
+      "name": "平冈中学（一）",
+      "score_boarding": 519,
+      "score_day": 519,
+      "school_id": "pgzx",
+      "scope": "面向全市招收AC类考生",
+      "district": "龙岗区"
+    },
+    {
+      "seq": 17,
+      "name": "平湖外国语学校（一）",
+      "score_boarding": 475,
+      "score_day": 475,
+      "scope": "面向全市招收AC类考生",
+      "district": "龙岗区"
+    },
+    {
+      "seq": 18,
+      "name": "广东实验中学深圳学校（一）",
+      "score_boarding": 554,
+      "score_day": 554,
+      "school_id": "gdss",
+      "scope": "面向全市招收AC类考生",
+      "district": "龙岗区"
+    },
+    {
+      "seq": 19,
+      "name": "新安中学（集团）高中部（一）",
+      "score_boarding": 554,
+      "score_day": 554,
+      "school_id": "xazx",
+      "scope": "面向全市招收AC类考生",
+      "district": "宝安区"
+    },
+    {
+      "seq": 20,
+      "name": "松岗中学（一）",
+      "score_boarding": 545,
+      "score_day": 545,
+      "scope": "面向全市招收AC类考生",
+      "district": "宝安区"
+    },
+    {
+      "seq": 21,
+      "name": "梅林中学（一）",
+      "score_boarding": 481,
+      "score_day": 481,
+      "scope": "面向全市招收AC类考生",
+      "district": "福田区"
+    },
+    {
+      "seq": 22,
+      "name": "横岗高级中学（一）",
+      "score_boarding": 480,
+      "score_day": 480,
+      "scope": "面向全市招收AC类考生",
+      "district": "龙岗区"
+    },
+    {
+      "seq": 23,
+      "name": "沙井中学（一）",
+      "score_boarding": 474,
+      "score_day": 474,
+      "scope": "面向全市招收AC类考生",
+      "district": "宝安区"
+    },
+    {
+      "seq": 24,
+      "name": "深圳中学（一）",
+      "score_boarding": 574,
+      "score_day": 574,
+      "school_id": "szms",
+      "scope": "面向全市招收AC类考生",
+      "district": "罗湖区"
+    },
+    {
+      "seq": 25,
+      "name": "深圳中学数理高中（一）",
+      "score_boarding": 528,
+      "score_day": 528,
+      "scope": "面向全市招收AC类考生",
+      "district": "深汕特别合作区"
+    },
+    {
+      "seq": 26,
+      "name": "深圳北理莫斯科大学附属实验中学（一）",
+      "score_boarding": 546,
+      "score_day": 546,
+      "scope": "面向全市招收AC类考生",
+      "district": "龙岗区"
+    },
+    {
+      "seq": 27,
+      "name": "深圳外国语学校（一）",
+      "score_boarding": 572,
+      "score_day": 572,
+      "school_id": "szwgy",
+      "scope": "面向全市招收AC类考生",
+      "district": "盐田区"
+    },
+    {
+      "seq": 28,
+      "name": "深圳外国语学校博雅高中（一）",
+      "score_boarding": 504,
+      "score_day": 504,
+      "scope": "面向全市招收AC类考生",
+      "district": "光明区"
+    },
+    {
+      "seq": 29,
+      "name": "深圳外国语学校弘知高中（一）",
+      "score_boarding": 517,
+      "score_day": 517,
+      "scope": "面向全市招收AC类考生",
+      "district": "光明区"
+    },
+    {
+      "seq": 30,
+      "name": "深圳外国语学校理工高中（一）",
+      "score_boarding": 490,
+      "score_day": 490,
+      "scope": "面向全市招收AC类考生",
+      "district": "光明区"
+    },
+    {
+      "seq": 31,
+      "name": "深圳外国语学校致远高中（一）",
+      "score_boarding": 492,
+      "score_day": 492,
+      "scope": "面向全市招收AC类考生",
+      "district": "光明区"
+    },
+    {
+      "seq": 32,
+      "name": "深圳外国语学校龙华高中部（一）",
+      "score_boarding": 555,
+      "score_day": 555,
+      "school_id": "szwgylh",
+      "scope": "面向全市招收AC类考生",
+      "district": "龙华区"
+    },
+    {
+      "seq": 33,
+      "name": "深圳大学附属中学（深大附中）（一）",
+      "score_boarding": 567,
+      "score_day": 567,
+      "school_id": "sdfs",
+      "scope": "面向全市招收AC类考生",
+      "district": "南山区"
+    },
+    {
+      "seq": 34,
+      "name": "深圳大学附属实验中学（一）",
+      "score_boarding": 549,
+      "score_day": 549,
+      "scope": "面向全市招收AC类考生",
+      "district": "光明区"
+    },
+    {
+      "seq": 35,
+      "name": "深圳实验学校（高中部）（一）",
+      "score_boarding": 573,
+      "score_day": 573,
+      "school_id": "szsy",
+      "scope": "面向全市招收AC类考生",
+      "district": "南山区"
+    },
+    {
+      "seq": 36,
+      "name": "深圳实验学校光明高中部（一）",
+      "score_boarding": 557,
+      "score_day": 557,
+      "school_id": "szsygm",
+      "scope": "面向全市招收AC类考生",
+      "district": "光明区"
+    },
+    {
+      "seq": 37,
+      "name": "深圳实验学校卓越高中（一）",
+      "score_boarding": 496,
+      "score_day": 496,
+      "scope": "面向全市招收AC类考生",
+      "district": "坪山区"
+    },
+    {
+      "seq": 38,
+      "name": "深圳实验学校崇文高中（一）",
+      "score_boarding": 503,
+      "score_day": 503,
+      "scope": "面向全市招收AC类考生",
+      "district": "坪山区"
+    },
+    {
+      "seq": 39,
+      "name": "深圳实验学校明理高中（一）",
+      "score_boarding": 533,
+      "score_day": 533,
+      "scope": "面向全市招收AC类考生",
+      "district": "坪山区"
+    },
+    {
+      "seq": 40,
+      "name": "深圳实验学校至臻高中（一）",
+      "score_boarding": 490,
+      "score_day": 490,
+      "scope": "面向全市招收AC类考生",
+      "district": "坪山区"
+    },
+    {
+      "seq": 41,
+      "name": "深圳市南山外国语学校（集团） 高级中学（一）",
+      "score_boarding": 561,
+      "score_day": 561,
+      "school_id": "nswgy",
+      "scope": "面向全市招收AC类考生",
+      "district": "南山区"
+    },
+    {
+      "seq": 42,
+      "name": "深圳市格致中学（一）",
+      "score_boarding": 545,
+      "score_day": 545,
+      "scope": "面向全市招收AC类考生",
+      "district": "龙华区"
+    },
+    {
+      "seq": 43,
+      "name": "深圳市燕川中学（一）",
+      "score_boarding": 515,
+      "score_day": 515,
+      "scope": "面向全市招收AC类考生",
+      "district": "宝安区"
+    },
+    {
+      "seq": 44,
+      "name": "深圳市福海中学（一）",
+      "score_boarding": 501,
+      "score_day": 501,
+      "scope": "面向全市招收AC类考生",
+      "district": "宝安区"
+    },
+    {
+      "seq": 45,
+      "name": "深圳市第七高级中学（一）",
+      "score_boarding": 504,
+      "score_day": 504,
+      "scope": "面向全市招收AC类考生",
+      "district": "宝安区"
+    },
+    {
+      "seq": 46,
+      "name": "深圳市第三高级中学（国内高考班） （一）",
+      "score_boarding": 531,
+      "score_day": 531,
+      "scope": "面向全市招收AC类考生",
+      "district": "龙岗区"
+    },
+    {
+      "seq": 47,
+      "name": "深圳市第二实验学校（一）",
+      "score_boarding": 558,
+      "score_day": 558,
+      "school_id": "desy2",
+      "scope": "面向全市招收AC类考生",
+      "district": "罗湖区"
+    },
+    {
+      "seq": 48,
+      "name": "深圳市第二实验学校明远高中（一）",
+      "score_boarding": 486,
+      "score_day": 486,
+      "scope": "面向全市招收AC类考生",
+      "district": "大鹏新区"
+    },
+    {
+      "seq": 49,
+      "name": "深圳市第二高级中学（一）",
+      "score_boarding": 561,
+      "score_day": 561,
+      "school_id": "desy",
+      "scope": "面向全市招收AC类考生",
+      "district": "南山区"
+    },
+    {
+      "seq": 50,
+      "name": "深圳市第二高级中学深汕实验学校（一）",
+      "score_boarding": 463,
+      "score_day": 463,
+      "scope": "面向全市招收AC类考生",
+      "district": "深汕特别合作区"
+    },
+    {
+      "seq": 51,
+      "name": "深圳市红山中学（一）",
+      "score_boarding": 544,
+      "score_day": 544,
+      "school_id": "hszx",
+      "scope": "面向全市招收AC类考生",
+      "district": "龙华区"
+    },
+    {
+      "seq": 52,
+      "name": "深圳市红岭教育集团大鹏华侨中学（一）",
+      "score_boarding": 522,
+      "score_day": 522,
+      "scope": "面向全市招收AC类考生",
+      "district": "大鹏新区"
+    },
+    {
+      "seq": 53,
+      "name": "深圳市美术学校（一）",
+      "score_boarding": 472,
+      "score_day": 472,
+      "school_id": "msxx",
+      "scope": "面向全市招收AC类考生",
+      "district": "罗湖区"
+    },
+    {
+      "seq": 54,
+      "name": "深圳市聚龙科学中学（一）",
+      "score_boarding": 490,
+      "score_day": 490,
+      "scope": "面向全市招收AC类考生",
+      "district": "坪山区"
+    },
+    {
+      "seq": 55,
+      "name": "深圳市致理中学（一）",
+      "score_boarding": 492,
+      "score_day": 492,
+      "scope": "面向全市招收AC类考生",
+      "district": "龙华区"
+    },
+    {
+      "seq": 56,
+      "name": "深圳市艺术高中（一）",
+      "score_boarding": 471,
+      "score_day": 471,
+      "scope": "面向全市招收AC类考生",
+      "district": "龙华区"
+    },
+    {
+      "seq": 57,
+      "name": "深圳市高级中学东校区（一）",
+      "score_boarding": 554,
+      "score_day": 554,
+      "school_id": "szgzdx",
+      "scope": "面向全市招收AC类考生",
+      "district": "坪山区"
+    },
+    {
+      "seq": 58,
+      "name": "深圳市高级中学中心校区（一）",
+      "score_boarding": 572,
+      "score_day": 572,
+      "school_id": "szgz",
+      "scope": "面向全市招收AC类考生",
+      "district": "福田区"
+    },
+    {
+      "seq": 59,
+      "name": "深圳市高级中学创新高中（一）",
+      "score_boarding": 544,
+      "score_day": 544,
+      "scope": "面向全市招收AC类考生",
+      "district": "龙岗区"
+    },
+    {
+      "seq": 60,
+      "name": "深圳市高级中学文博高中（一）",
+      "score_boarding": 525,
+      "score_day": 525,
+      "scope": "面向全市招收AC类考生",
+      "district": "龙岗区"
+    },
+    {
+      "seq": 61,
+      "name": "深圳市高级中学有为高中（一）",
+      "score_boarding": 510,
+      "score_day": 510,
+      "scope": "面向全市招收AC类考生",
+      "district": "龙岗区"
+    },
+    {
+      "seq": 62,
+      "name": "深圳市高级中学理慧高中（一）",
+      "score_boarding": 532,
+      "score_day": 532,
+      "scope": "面向全市招收AC类考生",
+      "district": "龙岗区"
+    },
+    {
+      "seq": 63,
+      "name": "深圳市龙华外国语高级中学（一）",
+      "score_boarding": 497,
+      "score_day": 497,
+      "scope": "面向全市招收AC类考生",
+      "district": "龙华区"
+    },
+    {
+      "seq": 64,
+      "name": "深圳市龙岗区实验高级中学（一）",
+      "score_boarding": 532,
+      "score_day": 532,
+      "scope": "面向全市招收AC类考生",
+      "district": "龙岗区"
+    },
+    {
+      "seq": 65,
+      "name": "深圳市龙津中学（一）",
+      "score_boarding": 537,
+      "score_day": 537,
+      "scope": "面向全市招收AC类考生",
+      "district": "宝安区"
+    },
+    {
+      "seq": 66,
+      "name": "深圳技术大学附属中学（一）",
+      "score_boarding": 528,
+      "score_day": 528,
+      "scope": "面向全市招收AC类考生",
+      "district": "坪山区"
+    },
+    {
+      "seq": 67,
+      "name": "深圳明德实验学校（集团）高级中学（大鹏校区）（一）",
+      "score_boarding": 474,
+      "score_day": 474,
+      "scope": "面向全市招收AC类考生",
+      "district": "大鹏新区"
+    },
+    {
+      "seq": 68,
+      "name": "深圳明德实验学校（集团）高级中学（香蜜校区）（一）",
+      "score_boarding": 544,
+      "score_day": 544,
+      "scope": "面向全市招收AC类考生",
+      "district": "福田区"
+    },
+    {
+      "seq": 69,
+      "name": "深圳科学高中（一）",
+      "score_boarding": 565,
+      "score_day": 565,
+      "school_id": "kxgd",
+      "scope": "面向全市招收AC类考生",
+      "district": "龙岗区"
+    },
+    {
+      "seq": 70,
+      "name": "深圳科学高中龙岗分校（一）",
+      "score_boarding": 552,
+      "score_day": 552,
+      "school_id": "kxgdlg",
+      "scope": "面向全市招收AC类考生",
+      "district": "龙岗区"
+    },
+    {
+      "seq": 71,
+      "name": "深圳第二外国语学校（一）",
+      "score_boarding": 541,
+      "score_day": 541,
+      "school_id": "deyw",
+      "scope": "面向全市招收AC类考生",
+      "district": "龙华区"
+    },
+    {
+      "seq": 72,
+      "name": "盐田高级中学（一）",
+      "score_boarding": 549,
+      "score_day": 549,
+      "scope": "面向全市招收AC类考生",
+      "district": "盐田区"
+    },
+    {
+      "seq": 73,
+      "name": "福田中学（一）",
+      "score_boarding": 538,
+      "score_day": 538,
+      "school_id": "ftzx",
+      "scope": "面向全市招收AC类考生",
+      "district": "福田区"
+    },
+    {
+      "seq": 74,
+      "name": "福田区外国语高级中学（一）",
+      "score_boarding": 530,
+      "score_day": 530,
+      "scope": "面向全市招收AC类考生",
+      "district": "福田区"
+    },
+    {
+      "seq": 75,
+      "name": "红岭中学（一）",
+      "score_boarding": 569,
+      "score_day": 569,
+      "school_id": "hlzx",
+      "scope": "面向全市招收AC类考生",
+      "district": "福田区"
+    },
+    {
+      "seq": 76,
+      "name": "罗湖外语学校（一）",
+      "score_boarding": 542,
+      "score_day": 542,
+      "scope": "面向全市招收AC类考生",
+      "district": "罗湖区"
+    },
+    {
+      "seq": 77,
+      "name": "罗湖高级中学（一）",
+      "score_boarding": 526,
+      "score_day": 526,
+      "scope": "面向全市招收AC类考生",
+      "district": "罗湖区"
+    },
+    {
+      "seq": 78,
+      "name": "翠园中学（一）",
+      "score_boarding": 559,
+      "score_day": 559,
+      "school_id": "cyzx",
+      "scope": "面向全市招收AC类考生",
+      "district": "罗湖区"
+    },
+    {
+      "seq": 79,
+      "name": "育才中学（一）",
+      "score_boarding": 567,
+      "score_day": 567,
+      "school_id": "yczx",
+      "scope": "面向全市招收AC类考生",
+      "district": "南山区"
+    },
+    {
+      "seq": 80,
+      "name": "西乡中学（一）",
+      "score_boarding": 513,
+      "score_day": 513,
+      "scope": "面向全市招收AC类考生",
+      "district": "宝安区"
+    },
+    {
+      "seq": 81,
+      "name": "观澜中学（一）",
+      "score_boarding": 501,
+      "score_day": 501,
+      "scope": "面向全市招收AC类考生",
+      "district": "龙华区"
+    },
+    {
+      "seq": 82,
+      "name": "龙华中学（一）",
+      "score_boarding": 468,
+      "score_day": 468,
+      "scope": "面向全市招收AC类考生",
+      "district": "龙华区"
+    },
+    {
+      "seq": 83,
+      "name": "龙华高级中学（一）",
+      "score_boarding": 557,
+      "score_day": 557,
+      "school_id": "lhgj",
+      "scope": "面向全市招收AC类考生",
+      "district": "龙华区"
+    },
+    {
+      "seq": 84,
+      "name": "龙城高级中学 （一）",
+      "score_boarding": 560,
+      "score_day": 560,
+      "school_id": "lcgz",
+      "scope": "面向全市招收AC类考生",
+      "district": "龙岗区"
+    }
+  ]
+}

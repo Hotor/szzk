@@ -1,0 +1,337 @@
+{
+  "meta": {
+    "year": 2025,
+    "category": "AC",
+    "compared_at": "2026-05-18",
+    "sources_total": 3,
+    "sources_ready": [
+      "100hsl",
+      "bendibao",
+      "szeb-manual"
+    ],
+    "sources_pending": []
+  },
+  "summary": {
+    "agree_count": 88,
+    "diff_count": 0,
+    "only_in_one_source": [
+      {
+        "key": "name:布吉高级中学",
+        "name": "布吉高级中学",
+        "only_in": "bendibao",
+        "scores": {
+          "boarding": 474,
+          "day": 470
+        }
+      },
+      {
+        "key": "name:深圳大学附属中学",
+        "name": "深圳大学附属中学",
+        "only_in": "bendibao",
+        "scores": {
+          "boarding": 562,
+          "day": 560
+        }
+      },
+      {
+        "key": "name:深圳实验学校",
+        "name": "深圳实验学校",
+        "only_in": "bendibao",
+        "scores": {
+          "boarding": 570,
+          "day": 569
+        }
+      },
+      {
+        "key": "name:深圳市第三高级中学",
+        "name": "深圳市第三高级中学",
+        "only_in": "bendibao",
+        "scores": {
+          "boarding": 524,
+          "day": 514
+        }
+      },
+      {
+        "key": "name:深圳市高级中学(东校区)",
+        "name": "深圳市高级中学（东校区）",
+        "only_in": "bendibao",
+        "scores": {
+          "boarding": 548,
+          "day": 538
+        }
+      },
+      {
+        "key": "name:深圳市高级中学(中心校区)",
+        "name": "深圳市高级中学（中心校区）",
+        "only_in": "bendibao",
+        "scores": {
+          "boarding": 569,
+          "day": 568
+        }
+      },
+      {
+        "key": "name:西乡中学",
+        "name": "西乡中学",
+        "only_in": "bendibao",
+        "scores": {
+          "boarding": 513,
+          "day": 506
+        }
+      }
+    ],
+    "only_in_some_sources": [
+      {
+        "key": "code:8310102",
+        "name": "深圳实验学校(高中部人(一)",
+        "school_id": "szsy",
+        "official_code": "8310102",
+        "present_in": [
+          "100hsl",
+          "szeb-manual"
+        ],
+        "missing_in": [
+          "bendibao"
+        ],
+        "scores": {
+          "100hsl": {
+            "score_boarding": 570,
+            "score_day": 569
+          },
+          "szeb-manual": {
+            "score_boarding": 570,
+            "score_day": 569
+          }
+        }
+      },
+      {
+        "key": "code:8310106",
+        "name": "深圳市高级中学中心校区(一)",
+        "school_id": "szgz",
+        "official_code": "8310106",
+        "present_in": [
+          "100hsl",
+          "szeb-manual"
+        ],
+        "missing_in": [
+          "bendibao"
+        ],
+        "scores": {
+          "100hsl": {
+            "score_boarding": 569,
+            "score_day": 568
+          },
+          "szeb-manual": {
+            "score_boarding": 569,
+            "score_day": 568
+          }
+        }
+      },
+      {
+        "key": "code:8310108",
+        "name": "深圳市第三高级中学(国内高考班) ( 一 )",
+        "school_id": null,
+        "official_code": "8310108",
+        "present_in": [
+          "100hsl",
+          "szeb-manual"
+        ],
+        "missing_in": [
+          "bendibao"
+        ],
+        "scores": {
+          "100hsl": {
+            "score_boarding": 524,
+            "score_day": 514
+          },
+          "szeb-manual": {
+            "score_boarding": 524,
+            "score_day": 514
+          }
+        }
+      },
+      {
+        "key": "code:8310112",
+        "name": "深圳大学附属中学(深大附中)(一)",
+        "school_id": "sdfs",
+        "official_code": "8310112",
+        "present_in": [
+          "100hsl",
+          "szeb-manual"
+        ],
+        "missing_in": [
+          "bendibao"
+        ],
+        "scores": {
+          "100hsl": {
+            "score_boarding": 562,
+            "score_day": 560
+          },
+          "szeb-manual": {
+            "score_boarding": 562,
+            "score_day": 560
+          }
+        }
+      },
+      {
+        "key": "code:8310136",
+        "name": "深圳市高级中学东校区(一)",
+        "school_id": "szgzdx",
+        "official_code": "8310136",
+        "present_in": [
+          "100hsl",
+          "szeb-manual"
+        ],
+        "missing_in": [
+          "bendibao"
+        ],
+        "scores": {
+          "100hsl": {
+            "score_boarding": 548,
+            "score_day": 538
+          },
+          "szeb-manual": {
+            "score_boarding": 548,
+            "score_day": 538
+          }
+        }
+      },
+      {
+        "key": "code:8310607",
+        "name": "西乡中学(",
+        "school_id": null,
+        "official_code": "8310607",
+        "present_in": [
+          "100hsl",
+          "szeb-manual"
+        ],
+        "missing_in": [
+          "bendibao"
+        ],
+        "scores": {
+          "100hsl": {
+            "score_boarding": 513,
+            "score_day": 506
+          },
+          "szeb-manual": {
+            "score_boarding": 513,
+            "score_day": 506
+          }
+        }
+      },
+      {
+        "key": "code:8310705",
+        "name": "布吉高级中学一)",
+        "school_id": null,
+        "official_code": "8310705",
+        "present_in": [
+          "100hsl",
+          "szeb-manual"
+        ],
+        "missing_in": [
+          "bendibao"
+        ],
+        "scores": {
+          "100hsl": {
+            "score_boarding": 474,
+            "score_day": 470
+          },
+          "szeb-manual": {
+            "score_boarding": 474,
+            "score_day": 470
+          }
+        }
+      }
+    ]
+  },
+  "diffs": [],
+  "agreements_sample": [
+    {
+      "key": "code:8310101",
+      "name": "深圳中学(一)",
+      "school_id": "szms",
+      "official_code": "8310101",
+      "by_source": {
+        "100hsl": {
+          "score_boarding": 574,
+          "score_day": 570
+        },
+        "bendibao": {
+          "score_boarding": 574,
+          "score_day": 570
+        },
+        "szeb-manual": {
+          "score_boarding": 574,
+          "score_day": 570
+        }
+      }
+    },
+    {
+      "key": "code:8310102",
+      "name": "深圳实验学校(高中部人(一)",
+      "school_id": "szsy",
+      "official_code": "8310102",
+      "by_source": {
+        "100hsl": {
+          "score_boarding": 570,
+          "score_day": 569
+        },
+        "szeb-manual": {
+          "score_boarding": 570,
+          "score_day": 569
+        }
+      }
+    },
+    {
+      "key": "code:8310105",
+      "name": "深圳外国语学校(一)",
+      "school_id": "szwgy",
+      "official_code": "8310105",
+      "by_source": {
+        "100hsl": {
+          "score_boarding": 568,
+          "score_day": 566
+        },
+        "bendibao": {
+          "score_boarding": 568,
+          "score_day": 566
+        },
+        "szeb-manual": {
+          "score_boarding": 568,
+          "score_day": 566
+        }
+      }
+    },
+    {
+      "key": "code:8310106",
+      "name": "深圳市高级中学中心校区(一)",
+      "school_id": "szgz",
+      "official_code": "8310106",
+      "by_source": {
+        "100hsl": {
+          "score_boarding": 569,
+          "score_day": 568
+        },
+        "szeb-manual": {
+          "score_boarding": 569,
+          "score_day": 568
+        }
+      }
+    },
+    {
+      "key": "code:8310108",
+      "name": "深圳市第三高级中学(国内高考班) ( 一 )",
+      "school_id": null,
+      "official_code": "8310108",
+      "by_source": {
+        "100hsl": {
+          "score_boarding": 524,
+          "score_day": 514
+        },
+        "szeb-manual": {
+          "score_boarding": 524,
+          "score_day": 514
+        }
+      }
+    }
+  ]
+}

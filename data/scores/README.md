@@ -1,5 +1,11 @@
 # 录取分数线数据说明
 
+## 分来源采集（推荐）
+
+各信息来源独立存放在 `sources/{year}/{source_id}.json`，对比报告在 `reports/`，人工裁定在 `adjudication/`。详见 [sources/README.md](sources/README.md)。
+
+正式合并结果仍为 `YYYY-ac.json`（由 `node scripts/generate_score_data.mjs` 在裁定后生成）。
+
 ## 文件命名
 
 - `YYYY-ac.json`：Y 年第一批（或汇总）**AC 类**公办/目标普高录取线

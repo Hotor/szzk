@@ -10,15 +10,31 @@
 | 2024 第一批录取标准 | [招考办公告（图片）](https://szeb.sz.gov.cn/szzkw/zkgg/zkxx/content/post_11470299.html) |
 | 2025 第一批录取标准 | [招考办公告（图片）](https://szeb.sz.gov.cn/szzkw/zkgg/zkxx/content/post_12297643.html) |
 
-## 分数线汇总（录入用）
+## 分数线汇总（分来源采集 → 对比 → 裁定）
 
-| 年份 | 官方公告 | 转载解析源 | 本地文件 |
-|------|----------|------------|----------|
-| 2025 AC | [post_12297643](https://szeb.sz.gov.cn/szzkw/zkgg/zkxx/content/post_12297643.html) | [100hsl wz_7419](http://www.100hsl.com/zhongkao/wz_7419.html)（88 校，含住宿/走读） | `2025-ac-official-extracted.json` → `2025-ac.json` |
-| 2024 AC | [post_11470299](https://szeb.sz.gov.cn/szzkw/zkgg/zkxx/content/post_11470299.html) | [100hsl wz_5173](http://www.100hsl.com/zhongkao/wz_5173.html)（88 校 AC 单线/代码） | `2024-ac-official-extracted.json` → `2024-ac.json` |
-| 2023 AC | [post_10741856](https://szeb.sz.gov.cn/szzkw/zkgg/zkxx/content/post_10741856.html) | [本地宝](https://sz.bendibao.com/edu/2023727/924125.shtm)（84 校 AC 单线；官方图为准） | `2023-ac-official-extracted.json` → `2023-ac.json` |
+**流程**：各来源独立 JSON → `compare_score_sources` 出差异报告 → 人工 `adjudication` → `generate_score_data` 写正式 `YYYY-ac.json`。
 
-重新抓取：`python3 scripts/extract_ac_official.py`，再 `node scripts/generate_score_data.mjs`。
+| 年份 | 官方公告 | 可自动抓取 | 需人工（图片） | 来源目录 |
+|------|----------|------------|----------------|----------|
+| 2025 AC | [post_12297643](https://szeb.sz.gov.cn/szzkw/zkgg/zkxx/content/post_12297643.html) | [100hsl](http://www.100hsl.com/zhongkao/wz_7419.html) | 本地宝、[官方图](https://szeb.sz.gov.cn/szzkw/zkgg/zkxx/content/post_12297643.html) | `sources/2025/` |
+| 2024 AC | [post_11470299](https://szeb.sz.gov.cn/szzkw/zkgg/zkxx/content/post_11470299.html) | [100hsl](http://www.100hsl.com/zhongkao/wz_5173.html) | 本地宝、官方图 | `sources/2024/` |
+| 2023 AC | [post_10741856](https://szeb.sz.gov.cn/szzkw/zkgg/zkxx/content/post_10741856.html) | [本地宝 HTML 表](https://sz.bendibao.com/edu/2023727/924125.shtm) | 官方图 | `sources/2023/` |
+
+```bash
+# 图片流水线（下载 → Agent/子代理读图 → 入库 → 对比）
+bash scripts/run_image_pipeline.sh
+
+python3 scripts/fetch_score_sources.py --migrate-legacy   # 首次迁移旧 extracted
+python3 scripts/fetch_score_sources.py                    # 抓取/刷新各 HTML 来源
+node scripts/compare_score_sources.mjs                    # 对比 → reports/
+node scripts/enrich_source_records.mjs 2025 bendibao      # 缺代码时按校名对齐
+# 编辑 data/scores/adjudication/{year}-ac.json 后：
+node scripts/generate_score_data.mjs                      # 生成 YYYY-ac.json
+```
+
+图片缓存目录：`data/scores/images/{year}/{source_id}/`。2024 年招考办公告图已由本地宝转载（`news/20247/27/*.png`），可用视觉模型逐页解析后写入 `image_extractions/` 再 `ingest_image_extraction.py`。
+
+对比报告：`data/scores/reports/{year}-ac-sources-diff.md`。来源注册表：`scripts/score_source_registry.json`。
 
 ## 名额分配
 

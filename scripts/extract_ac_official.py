@@ -379,19 +379,13 @@ def extract_year(year: int) -> None:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser()
-    parser.add_argument(
-        "years",
-        nargs="*",
-        type=int,
-        default=[2023, 2024, 2025],
-        help="years to extract (default: 2023 2024 2025)",
+    """兼容入口：请优先使用 scripts/fetch_score_sources.py"""
+    import subprocess
+    import sys
+
+    subprocess.check_call(
+        [sys.executable, str(ROOT / "scripts" / "fetch_score_sources.py"), *sys.argv[1:]],
     )
-    args = parser.parse_args()
-    for year in args.years:
-        if year not in YEAR_CONFIG:
-            raise SystemExit(f"unsupported year: {year}")
-        extract_year(year)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,11 @@
+{
+  "meta": {
+    "year": 2025,
+    "category": "AC",
+    "status": "draft",
+    "default_source_id": "100hsl",
+    "updated_at": "2026-05-18",
+    "reviewer_note": "待对照 sources/2025/ 各来源及 reports/2025-ac-sources-diff.md 后改为 approved"
+  },
+  "decisions": []
+}

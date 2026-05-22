@@ -1,0 +1,101 @@
+{
+  "meta": {
+    "year": 2023,
+    "category": "AC",
+    "compared_at": "2026-05-18",
+    "sources_total": 2,
+    "sources_ready": [
+      "bendibao",
+      "szeb-manual"
+    ],
+    "sources_pending": []
+  },
+  "summary": {
+    "agree_count": 84,
+    "diff_count": 0,
+    "only_in_one_source": []
+  },
+  "diffs": [],
+  "agreements_sample": [
+    {
+      "key": "id:bazx",
+      "name": "宝安中学（集团）高中部（一）",
+      "school_id": "bazx",
+      "official_code": null,
+      "by_source": {
+        "bendibao": {
+          "score_boarding": 568,
+          "score_day": 568
+        },
+        "szeb-manual": {
+          "score_boarding": 568,
+          "score_day": 568
+        }
+      }
+    },
+    {
+      "key": "id:bjsdfz",
+      "name": "北师大南山附属学校中学部（一）",
+      "school_id": "bjsdfz",
+      "official_code": null,
+      "by_source": {
+        "bendibao": {
+          "score_boarding": 563,
+          "score_day": 563
+        },
+        "szeb-manual": {
+          "score_boarding": 563,
+          "score_day": 563
+        }
+      }
+    },
+    {
+      "key": "id:bjzx",
+      "name": "布吉中学（一）",
+      "school_id": "bjzx",
+      "official_code": null,
+      "by_source": {
+        "bendibao": {
+          "score_boarding": 456,
+          "score_day": 456
+        },
+        "szeb-manual": {
+          "score_boarding": 456,
+          "score_day": 456
+        }
+      }
+    },
+    {
+      "key": "id:cyzx",
+      "name": "翠园中学（一）",
+      "school_id": "cyzx",
+      "official_code": null,
+      "by_source": {
+        "bendibao": {
+          "score_boarding": 559,
+          "score_day": 559
+        },
+        "szeb-manual": {
+          "score_boarding": 559,
+          "score_day": 559
+        }
+      }
+    },
+    {
+      "key": "id:desy",
+      "name": "深圳市第二高级中学（一）",
+      "school_id": "desy",
+      "official_code": null,
+      "by_source": {
+        "bendibao": {
+          "score_boarding": 561,
+          "score_day": 561
+        },
+        "szeb-manual": {
+          "score_boarding": 561,
+          "score_day": 561
+        }
+      }
+    }
+  ]
+}

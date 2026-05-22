@@ -1,0 +1,11 @@
+{
+  "meta": {
+    "year": 2023,
+    "category": "AC",
+    "status": "draft",
+    "default_source_id": "bendibao",
+    "updated_at": "2026-05-18",
+    "reviewer_note": "待人工录入 szeb-manual 并与 bendibao 对比后改为 approved"
+  },
+  "decisions": []
+}

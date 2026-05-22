@@ -1,0 +1,803 @@
+[
+  {
+    "seq": 1,
+    "official_code": "8310101",
+    "name": "深圳中学（一）",
+    "score_boarding": 567,
+    "score_day": 567,
+    "tie_break": "生物地理：93;语数英三科总分：292",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 2,
+    "official_code": "8310191",
+    "name": "深圳中学科技高中（一）",
+    "score_boarding": 464,
+    "score_day": 464,
+    "tie_break": "生物地理：94",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 3,
+    "official_code": "8310178",
+    "name": "深圳中学数理高中（一）",
+    "score_boarding": 483,
+    "score_day": 483,
+    "tie_break": "生物地理：77",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 4,
+    "official_code": "8310193",
+    "name": "深圳中学实验高中（一）",
+    "score_boarding": 467,
+    "score_day": 467,
+    "tie_break": "生物地理：85",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 5,
+    "official_code": "8310102",
+    "name": "深圳实验学校（高中部）（一）",
+    "score_boarding": 567,
+    "score_day": 567,
+    "tie_break": "生物地理：95;语数英三科总分：294",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 6,
+    "official_code": "8310141",
+    "name": "深圳实验学校（光明高中部）（一）",
+    "score_boarding": 543,
+    "score_day": 543,
+    "tie_break": "生物地理：98",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 7,
+    "official_code": "8310158",
+    "name": "深圳实验学校明理高中（一）",
+    "score_boarding": 509,
+    "score_day": 509,
+    "tie_break": "生物地理：84;语数英三科总分：255",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 8,
+    "official_code": "8310160",
+    "name": "深圳实验学校崇文高中（一）",
+    "score_boarding": 492,
+    "score_day": 492,
+    "tie_break": "生物地理：80;语数英三科总分：243",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 9,
+    "official_code": "8310162",
+    "name": "深圳实验学校卓越高中（一）",
+    "score_boarding": 481,
+    "score_day": 481,
+    "tie_break": "生物地理：86",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 10,
+    "official_code": "8310180",
+    "name": "深圳实验学校至臻高中（一）",
+    "score_boarding": 473,
+    "score_day": 473,
+    "tie_break": "生物地理：70",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 11,
+    "official_code": "8310105",
+    "name": "深圳外国语学校（一）",
+    "score_boarding": 565,
+    "score_day": 565,
+    "tie_break": "生物地理：95;语数英三科总分：294",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 12,
+    "official_code": "8310139",
+    "name": "深圳外国语学校龙华高中部（一）",
+    "score_boarding": 543,
+    "score_day": 543,
+    "tie_break": "生物地理：90;语数英三科总分：278",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 13,
+    "official_code": "8310164",
+    "name": "深圳外国语学校致远高中（一）",
+    "score_boarding": 468,
+    "score_day": 468,
+    "tie_break": "生物地理：75",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 14,
+    "official_code": "8310166",
+    "name": "深圳外国语学校弘知高中（一）",
+    "score_boarding": 502,
+    "score_day": 502,
+    "tie_break": "生物地理：79;语数英三科总分：257",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 15,
+    "official_code": "8310168",
+    "name": "深圳外国语学校博雅高中（一）",
+    "score_boarding": 485,
+    "score_day": 485,
+    "tie_break": "生物地理：78",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 16,
+    "official_code": "8310182",
+    "name": "深圳外国语学校理工高中（一）",
+    "score_boarding": 465,
+    "score_day": 465,
+    "tie_break": "生物地理：86",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 17,
+    "official_code": "8310106",
+    "name": "深圳市高级中学中心校区（一）",
+    "score_boarding": 565,
+    "score_day": 565,
+    "tie_break": "生物地理：93;语数英三科总分：290",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 18,
+    "official_code": "8310136",
+    "name": "深圳市高级中学东校区（一）",
+    "score_boarding": 541,
+    "score_day": 541,
+    "tie_break": "生物地理：86;语数英三科总分：274",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 19,
+    "official_code": "8310170",
+    "name": "深圳市高级中学创新高中（一）",
+    "score_boarding": 526,
+    "score_day": 526,
+    "tie_break": "生物地理：90;语数英三科总分：267",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 20,
+    "official_code": "8310172",
+    "name": "深圳市高级中学文博高中（一）",
+    "score_boarding": 507,
+    "score_day": 507,
+    "tie_break": "生物地理：84;语数英三科总分：251",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 21,
+    "official_code": "8310174",
+    "name": "深圳市高级中学理慧高中（一）",
+    "score_boarding": 512,
+    "score_day": 512,
+    "tie_break": "生物地理：92",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 22,
+    "official_code": "8310184",
+    "name": "深圳市高级中学有为高中（一）",
+    "score_boarding": 503,
+    "score_day": 503,
+    "tie_break": "生物地理：85;语数英三科总分：263",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 23,
+    "official_code": "8310108",
+    "name": "深圳市第三高级中学（国内高考班）（一）",
+    "score_boarding": 514,
+    "score_day": 514,
+    "tie_break": "生物地理：80;语数英三科总分：261",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 24,
+    "official_code": "8310112",
+    "name": "深圳大学附属中学（深大附中）（一）",
+    "score_boarding": 558,
+    "score_day": 558,
+    "tie_break": "生物地理：92;语数英三科总分：286",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 25,
+    "official_code": "8310152",
+    "name": "深圳大学附属实验中学（一）",
+    "score_boarding": 537,
+    "score_day": 537,
+    "tie_break": "生物地理：82;语数英三科总分：274",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 26,
+    "official_code": "8310114",
+    "name": "深圳市第二实验学校（一）",
+    "score_boarding": 548,
+    "score_day": 548,
+    "tie_break": "生物地理：81",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 27,
+    "official_code": "8310186",
+    "name": "深圳市第二实验学校明远高中（一）",
+    "score_boarding": 464,
+    "score_day": 464,
+    "tie_break": "生物地理：76;语数英三科总分：223",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 28,
+    "official_code": "8310116",
+    "name": "深圳市第二高级中学（一）",
+    "score_boarding": 551,
+    "score_day": 551,
+    "tie_break": "生物地理：85",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 29,
+    "official_code": "8310176",
+    "name": "深圳市第二高级中学深汕实验学校（一）",
+    "score_boarding": 448,
+    "score_day": 448,
+    "tie_break": "生物地理：41",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 30,
+    "official_code": "8310118",
+    "name": "深圳第二外国语学校（一）",
+    "score_boarding": 523,
+    "score_day": 523,
+    "tie_break": "生物地理：83;语数英三科总分：262",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 31,
+    "official_code": "8310120",
+    "name": "深圳科学高中（一）",
+    "score_boarding": 555,
+    "score_day": 555,
+    "tie_break": "生物地理：93;语数英三科总分：284",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 32,
+    "official_code": "8310145",
+    "name": "深圳科学高中龙岗分校（一）",
+    "score_boarding": 538,
+    "score_day": 538,
+    "tie_break": "生物地理：97",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 33,
+    "official_code": "8310134",
+    "name": "深圳市第七高级中学（一）",
+    "score_boarding": 485,
+    "score_day": 485,
+    "tie_break": "生物地理：80;语数英三科总分：246",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 34,
+    "official_code": "8310150",
+    "name": "南方科技大学附属中学（一）",
+    "score_boarding": 549,
+    "score_day": 549,
+    "tie_break": "生物地理：90",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 35,
+    "official_code": "8310147",
+    "name": "广东实验中学深圳学校（一）",
+    "score_boarding": 542,
+    "score_day": 542,
+    "tie_break": "生物地理：92;语数英三科总分：271",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 36,
+    "official_code": "8310154",
+    "name": "深圳技术大学附属中学（一）",
+    "score_boarding": 518,
+    "score_day": 518,
+    "tie_break": "生物地理：84;语数英三科总分：267",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 37,
+    "official_code": "8310156",
+    "name": "东北师范大学附属中学深圳学校（一）",
+    "score_boarding": 535,
+    "score_day": 535,
+    "tie_break": "生物地理：85;语数英三科总分：268",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 38,
+    "official_code": "8310189",
+    "name": "深圳北理莫斯科大学附属实验中学（一）",
+    "score_boarding": 534,
+    "score_day": 534,
+    "tie_break": "生物地理：84;语数英三科总分：270",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 39,
+    "official_code": "8310401",
+    "name": "红岭中学（一）",
+    "score_boarding": 560,
+    "score_day": 560,
+    "tie_break": "生物地理：95;语数英三科总分：286",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 40,
+    "official_code": "8310403",
+    "name": "福田中学（一）",
+    "score_boarding": 523,
+    "score_day": 523,
+    "tie_break": "生物地理：82;语数英三科总分：267",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 41,
+    "official_code": "8310405",
+    "name": "北京大学附属中学深圳学校（一）",
+    "score_boarding": 463,
+    "score_day": 463,
+    "tie_break": "生物地理：83",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 42,
+    "official_code": "8310407",
+    "name": "福田区外国语高级中学（一）",
+    "score_boarding": 513,
+    "score_day": 513,
+    "tie_break": "生物地理：71",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 43,
+    "official_code": "8310424",
+    "name": "深圳明德实验学校（集团）高级中学（香蜜校区）（一）",
+    "score_boarding": 527,
+    "score_day": 527,
+    "tie_break": "生物地理：87",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 44,
+    "official_code": "8310426",
+    "name": "深圳明德实验学校（集团）高级中学（梅中校区）（一）",
+    "score_boarding": 454,
+    "score_day": 454,
+    "tie_break": "生物地理：78",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 45,
+    "official_code": "8310420",
+    "name": "深圳市云顶学校",
+    "score_boarding": 325,
+    "score_day": 325,
+    "tie_break": null,
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 46,
+    "official_code": "8310301",
+    "name": "翠园中学（一）",
+    "score_boarding": 548,
+    "score_day": 548,
+    "tie_break": "生物地理：94;语数英三科总分：276",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 47,
+    "official_code": "8310303",
+    "name": "罗湖高级中学（一）",
+    "score_boarding": 510,
+    "score_day": 510,
+    "tie_break": "生物地理：80",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 48,
+    "official_code": "8310305",
+    "name": "罗湖外语学校（一）",
+    "score_boarding": 522,
+    "score_day": 522,
+    "tie_break": "生物地理：84;语数英三科总分：262",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 49,
+    "official_code": "8310306",
+    "name": "深圳市美术学校（一）",
+    "score_boarding": 442,
+    "score_day": 442,
+    "tie_break": "生物地理：62",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 50,
+    "official_code": "8310501",
+    "name": "南头中学（一）",
+    "score_boarding": 533,
+    "score_day": 533,
+    "tie_break": "生物地理：92;语数英三科总分：268",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 51,
+    "official_code": "8310503",
+    "name": "育才中学（一）",
+    "score_boarding": 559,
+    "score_day": 559,
+    "tie_break": "生物地理：93",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 52,
+    "official_code": "8310505",
+    "name": "华侨城高级中学（一）",
+    "score_boarding": 530,
+    "score_day": 530,
+    "tie_break": "生物地理：89;语数英三科总分：264",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 53,
+    "official_code": "8310507",
+    "name": "北京师范大学南山附属学校（一）",
+    "score_boarding": 556,
+    "score_day": 556,
+    "tie_break": "生物地理：94;语数英三科总分：283",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 54,
+    "official_code": "8310509",
+    "name": "南山外国语学校（集团）高级中学（一）",
+    "score_boarding": 551,
+    "score_day": 551,
+    "tie_break": "生物地理：85;语数英三科总分：284",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 55,
+    "official_code": "8310801",
+    "name": "盐田高级中学（一）",
+    "score_boarding": 533,
+    "score_day": 533,
+    "tie_break": "生物地理：94",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 56,
+    "official_code": "8310601",
+    "name": "宝安中学（集团）高中部（一）",
+    "score_boarding": 559,
+    "score_day": 559,
+    "tie_break": "生物地理：94;语数英三科总分：286",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 57,
+    "official_code": "8310605",
+    "name": "新安中学（集团）高中部（一）",
+    "score_boarding": 540,
+    "score_day": 540,
+    "tie_break": "生物地理：85;语数英三科总分：281",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 58,
+    "official_code": "8310603",
+    "name": "宝安第一外国语学校（一）",
+    "score_boarding": 526,
+    "score_day": 526,
+    "tie_break": "生物地理：85",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 59,
+    "official_code": "8310607",
+    "name": "西乡中学（一）",
+    "score_boarding": 493,
+    "score_day": 493,
+    "tie_break": "生物地理：77;语数英三科总分：239",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 60,
+    "official_code": "8310609",
+    "name": "沙井中学（一）",
+    "score_boarding": 450,
+    "score_day": 450,
+    "tie_break": "生物地理：78;语数英三科总分：230",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 61,
+    "official_code": "8310611",
+    "name": "松岗中学（一）",
+    "score_boarding": 527,
+    "score_day": 527,
+    "tie_break": "生物地理：92",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 62,
+    "official_code": "8310616",
+    "name": "石岩外国语学校（一）",
+    "score_boarding": 447,
+    "score_day": 447,
+    "tie_break": "生物地理：78",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 63,
+    "official_code": "8310639",
+    "name": "深圳市福海中学（一）",
+    "score_boarding": 484,
+    "score_day": 484,
+    "tie_break": "生物地理：75;语数英三科总分：243",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 64,
+    "official_code": "8310641",
+    "name": "深圳市龙津中学（一）",
+    "score_boarding": 520,
+    "score_day": 520,
+    "tie_break": "生物地理：92;语数英三科总分：266",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 65,
+    "official_code": "8310643",
+    "name": "深圳市燕川中学（一）",
+    "score_boarding": 504,
+    "score_day": 504,
+    "tie_break": "生物地理：91;语数英三科总分：247",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 66,
+    "official_code": "8310701",
+    "name": "龙城高级中学（一）",
+    "score_boarding": 550,
+    "score_day": 550,
+    "tie_break": "生物地理：94;语数英三科总分：281",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 67,
+    "official_code": "8310703",
+    "name": "平冈中学（一）",
+    "score_boarding": 504,
+    "score_day": 504,
+    "tie_break": "生物地理：88;语数英三科总分：256",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 68,
+    "official_code": "8310705",
+    "name": "布吉高级中学（一）",
+    "score_boarding": 454,
+    "score_day": 454,
+    "tie_break": "生物地理：74;语数英三科总分：216",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 69,
+    "official_code": "8310707",
+    "name": "布吉中学（一）",
+    "score_boarding": 445,
+    "score_day": 445,
+    "tie_break": "生物地理：60",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 70,
+    "official_code": "8310709",
+    "name": "横岗高级中学（一）",
+    "score_boarding": 458,
+    "score_day": 458,
+    "tie_break": "生物地理：74;语数英三科总分：218",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 71,
+    "official_code": "8310711",
+    "name": "平湖外国语学校（一）",
+    "score_boarding": 451,
+    "score_day": 451,
+    "tie_break": "生物地理：72;语数英三科总分：214",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 72,
+    "official_code": "8310713",
+    "name": "华中师范大学龙岗附属中学（一）",
+    "score_boarding": 539,
+    "score_day": 539,
+    "tie_break": "生物地理：86",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 73,
+    "official_code": "8310744",
+    "name": "龙岗区实验高级中学（一）",
+    "score_boarding": 523,
+    "score_day": 523,
+    "tie_break": "生物地理：87;语数英三科总分：268",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 74,
+    "official_code": "8311001",
+    "name": "龙华中学（一）",
+    "score_boarding": 449,
+    "score_day": 449,
+    "tie_break": null,
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 75,
+    "official_code": "8311003",
+    "name": "观澜中学（一）",
+    "score_boarding": 476,
+    "score_day": 476,
+    "tie_break": "生物地理：79",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 76,
+    "official_code": "8311005",
+    "name": "龙华高级中学（一）",
+    "score_boarding": 546,
+    "score_day": 546,
+    "tie_break": "生物地理：88;语数英三科总分：275",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 77,
+    "official_code": "8311014",
+    "name": "深圳市艺术高中（一）",
+    "score_boarding": 450,
+    "score_day": 450,
+    "tie_break": "生物地理：70",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 78,
+    "official_code": "8311016",
+    "name": "深圳市格致中学（一）",
+    "score_boarding": 530,
+    "score_day": 530,
+    "tie_break": "生物地理：91",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 79,
+    "official_code": "8311018",
+    "name": "深圳市红山中学（一）",
+    "score_boarding": 529,
+    "score_day": 529,
+    "tie_break": null,
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 80,
+    "official_code": "8311022",
+    "name": "深圳市龙华外国语高级中学（一）",
+    "score_boarding": 482,
+    "score_day": 482,
+    "tie_break": "生物地理：80",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 81,
+    "official_code": "8311025",
+    "name": "深圳市致理中学（一）",
+    "score_boarding": 474,
+    "score_day": 474,
+    "tie_break": "生物地理：88;语数英三科总分：242",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 82,
+    "official_code": "8311027",
+    "name": "深圳市龙华科技实验高级中学（一）",
+    "score_boarding": 466,
+    "score_day": 466,
+    "tie_break": "生物地理：87",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 83,
+    "official_code": "8310201",
+    "name": "坪山高级中学（一）",
+    "score_boarding": 468,
+    "score_day": 468,
+    "tie_break": "生物地理：83;语数英三科总分：231",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 84,
+    "official_code": "8310208",
+    "name": "深圳市麒龙科学中学（一）",
+    "score_boarding": 464,
+    "score_day": 464,
+    "tie_break": "生物地理：81",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 85,
+    "official_code": "8310901",
+    "name": "光明区高级中学（一）",
+    "score_boarding": 489,
+    "score_day": 489,
+    "tie_break": "生物地理：78;语数英三科总分：235",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 86,
+    "official_code": "8310903",
+    "name": "光明中学（一）",
+    "score_boarding": 459,
+    "score_day": 459,
+    "tie_break": "生物地理：86",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 87,
+    "official_code": "8310906",
+    "name": "中国科学院深圳理工大学附属实验高级中学（一）",
+    "score_boarding": 528,
+    "score_day": 528,
+    "tie_break": "生物地理：89;语数英三科总分：275",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 88,
+    "official_code": "8311101",
+    "name": "人大附中深圳学校（一）",
+    "score_boarding": 545,
+    "score_day": 545,
+    "tie_break": "生物地理：93;语数英三科总分：278",
+    "scope": "面向全市招收AC类考生"
+  },
+  {
+    "seq": 89,
+    "official_code": "8311105",
+    "name": "红岭教育集团大鹏华侨中学（一）",
+    "score_boarding": 508,
+    "score_day": 508,
+    "tie_break": "生物地理：85;语数英三科总分：263",
+    "scope": "面向全市招收AC类考生"
+  }
+]

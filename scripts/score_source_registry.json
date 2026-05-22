@@ -1,0 +1,79 @@
+{
+  "description": "各年 AC 类第一批普高分数线：按来源独立采集，再 compare 后人工裁定",
+  "years": {
+    "2023": {
+      "official_url": "https://szeb.sz.gov.cn/szzkw/zkgg/zkxx/content/post_10741856.html",
+      "sources": [
+        {
+          "id": "bendibao",
+          "label": "深圳本地宝（HTML 表）",
+          "url": "https://sz.bendibao.com/edu/2023727/924125.shtm",
+          "format": "bendibao_ac",
+          "kind": "auto"
+        },
+        {
+          "id": "szeb-manual",
+          "label": "市招考办公告（图片，人工录入）",
+          "url": "https://szeb.sz.gov.cn/szzkw/zkgg/zkxx/content/post_10741856.html",
+          "format": "manual",
+          "kind": "manual",
+          "note": "对照官方公告长图逐校录入；可与 bendibao 交叉核对"
+        }
+      ]
+    },
+    "2024": {
+      "official_url": "https://szeb.sz.gov.cn/szzkw/zkgg/zkxx/content/post_11470299.html",
+      "sources": [
+        {
+          "id": "100hsl",
+          "label": "中考网 100hsl（HTML 表）",
+          "url": "http://www.100hsl.com/zhongkao/wz_5173.html",
+          "format": "code_score_scope",
+          "kind": "auto"
+        },
+        {
+          "id": "bendibao",
+          "label": "深圳本地宝（图片，人工录入）",
+          "url": "http://sz.bendibao.com/news/2024727/976782.htm",
+          "format": "manual",
+          "kind": "manual",
+          "note": "页面为图片汇总，需对照图录入；录入后参与对比"
+        },
+        {
+          "id": "szeb-manual",
+          "label": "市招考办公告（图片，人工录入）",
+          "url": "https://szeb.sz.gov.cn/szzkw/zkgg/zkxx/content/post_11470299.html",
+          "format": "manual",
+          "kind": "manual"
+        }
+      ]
+    },
+    "2025": {
+      "official_url": "https://szeb.sz.gov.cn/szzkw/zkgg/zkxx/content/post_12297643.html",
+      "sources": [
+        {
+          "id": "100hsl",
+          "label": "中考网 100hsl（HTML 表）",
+          "url": "http://www.100hsl.com/zhongkao/wz_7419.html",
+          "format": "seq_boarding_day",
+          "kind": "auto"
+        },
+        {
+          "id": "bendibao",
+          "label": "深圳本地宝（图片，人工录入）",
+          "url": "http://sz.bendibao.com/edu/2022726/895410.shtm",
+          "format": "manual",
+          "kind": "manual",
+          "note": "页面为图片汇总，需对照图录入"
+        },
+        {
+          "id": "szeb-manual",
+          "label": "市招考办公告（图片，人工录入）",
+          "url": "https://szeb.sz.gov.cn/szzkw/zkgg/zkxx/content/post_12297643.html",
+          "format": "manual",
+          "kind": "manual"
+        }
+      ]
+    }
+  }
+}
